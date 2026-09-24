@@ -1,0 +1,2314 @@
+✅ 找到微信
+Name: WeChat
+Bundle: com.tencent.xinWeChat
+PID: 53804
+
+ROLE: AXApplication
+TITLE: WeChat
+  ROLE: AXWindow
+  TITLE: WeChat (Chats)
+    ROLE: AXButton
+    TITLE: Profile Photo
+    ROLE: AXRadioButton
+    VALUE: 1
+    DESC: Chats
+    ROLE: AXRadioButton
+    VALUE: 0
+    DESC: Contacts
+    ROLE: AXRadioButton
+    VALUE: 0
+    DESC: Favorites
+    ROLE: AXButton
+    ROLE: AXButton
+    DESC: Handoff
+      ROLE: AXImage
+      ROLE: AXImage
+    ROLE: AXButton
+    ROLE: AXButton
+    TITLE: Moments
+    ROLE: AXButton
+    ROLE: AXButton
+    ROLE: AXSplitGroup
+      ROLE: AXTextField
+        ROLE: AXStaticText
+      ROLE: AXScrollArea
+        ROLE: AXTable
+        DESC: Chats
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 爱妻,[Photo],03:04,Sticky on Top
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Group,[Photo],2026/09/22,1 unread message(s),Sticky on Top
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 生物,[Photo],2026/09/22,1 unread message(s),Sticky on Top
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 我已经红透半边天了,Leo: 谁鸡巴想读啊,2026/09/22,1 unread message(s),Sticky on Top
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 855破产了,[Video],2026/07/04,1 unread message(s),Sticky on Top
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 巴蜀芜湖上将,你来啊倒是,2026/05/11,1 unread message(s),Sticky on Top
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXCell
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 英雄登场,[281 messages] 贪狼先生: 但斯内普让个尼哥演这是否有点,03:15,281 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 小雪的研究生友友,[155 messages] 小吴: 有点恐怖了,03:15,155 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 鼠片电竞鼠窝板板闲聊2群,[768 messages] 。。。: [Sticker],03:12,768 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Official Accounts,新疆是个好地方: [Link] 文化和旅游部中秋、国庆假期出游提示,02:59,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: CuSO4,襙妳玛,02:50,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 📷摄影交流群（大学生版）,"Glimpse"与群里其他人都不是朋友关系，请注意隐私安全,01:57,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 王桓宇,你那个朋友去了吗,01:54,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Leo,有feedback吗,01:53,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 安省大学接送联盟,[15 messages] Lucy在🇨🇦卡尔加里5站: [Photo],01:05,15 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 摩托车服务中心驾考通知群D,[13 messages] 西域摩界摩托车驾考-小胖教练: [Photo],01:03,13 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 我爱我家,老弟: 米饭,00:12,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 2025水loo出行生活群,[24 messages] 笑着说再见: 机场接送 行李寄存 房间清洁 瀑布旅游用车，带物 长短途搬家
+
+10月份阿岗昆看枫叶🍁预约开始了
+
+9月24号上午11点loo—机场—北约克
+下午接机ca993回滑铁卢
+
+9月25号晚上5:30左右多伦多回滑铁卢
+
+9月26号上午9:30滑铁卢往返瀑布
+
+9月27号上午10点滑铁卢—多伦多
+下午6点多伦多回滑铁卢
+
+9月30号中午12点滑铁卢—机场
+下午1点之后机场回滑铁卢
+
+10月3号早上5点滑铁卢—机场密西
+早上6点后机场附近回滑铁卢
+
+10月10号下午5:30左右机场回滑铁卢
+
+10月16号上午11点左右loo—机场
+
+长期提供各种用车 多伦多周边城镇旅游，密西沙加，多伦多，机场接送，伦敦，渥太华，蒙特利尔接送，搬家，老司机，开车稳，需要提前联系预约,2026/09/22,24 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 2026水Loo出行生活群,[16 messages] 笑着说再见: 机场接送 行李寄存 房间清洁 瀑布旅游用车，带物 长短途搬家
+
+10月份阿岗昆看枫叶🍁预约开始了
+
+9月24号上午11点loo—机场—北约克
+下午接机ca993回滑铁卢
+
+9月25号晚上5:30左右多伦多回滑铁卢
+
+9月26号上午9:30滑铁卢往返瀑布
+
+9月27号上午10点滑铁卢—多伦多
+下午6点多伦多回滑铁卢
+
+9月30号中午12点滑铁卢—机场
+下午1点之后机场回滑铁卢
+
+10月3号早上5点滑铁卢—机场密西
+早上6点后机场附近回滑铁卢
+
+10月10号下午5:30左右机场回滑铁卢
+
+10月16号上午11点左右loo—机场
+
+长期提供各种用车 多伦多周边城镇旅游，密西沙加，多伦多，机场接送，伦敦，渥太华，蒙特利尔接送，搬家，老司机，开车稳，需要提前联系预约,2026/09/22,16 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 2⃣滑铁卢搭车二手租房招聘2⃣群,[19 messages] 笑着说再见: 机场接送 行李寄存 房间清洁 瀑布旅游用车，带物 长短途搬家
+
+10月份阿岗昆看枫叶🍁预约开始了
+
+9月24号上午11点loo—机场—北约克
+下午接机ca993回滑铁卢
+
+9月25号晚上5:30左右多伦多回滑铁卢
+
+9月26号上午9:30滑铁卢往返瀑布
+
+9月27号上午10点滑铁卢—多伦多
+下午6点多伦多回滑铁卢
+
+9月30号中午12点滑铁卢—机场
+下午1点之后机场回滑铁卢
+
+10月3号早上5点滑铁卢—机场密西
+早上6点后机场附近回滑铁卢
+
+10月10号下午5:30左右机场回滑铁卢
+
+10月16号上午11点左右loo—机场
+
+长期提供各种用车 多伦多周边城镇旅游，密西沙加，多伦多，机场接送，伦敦，渥太华，蒙特利尔接送，搬家，老司机，开车稳，需要提前联系预约,2026/09/22,19 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 企鹅集运滑铁卢普敏货空运拼邮群,[6 messages] Stella X: #普货接龙 本批  9️⃣月2️⃣8️⃣号截单，9️⃣5️⃣rmb/kg 0.1kg也能寄 无首重 比如0.1kg，运费就是 0.1kg*95rmb/kg=9.5rmb  🌟免费拆快递合并打包📦，无任何隐形费用  🌟普货可寄衣服鞋子包包（包括品牌） 护肤品、指甲油、茶叶花茶等   通知：敏感货空运拼邮暂时停发 ，普货拼邮照常进行  1. 国际物流Seven🍃 2. 小joyce 3. Alix Lian 4. Cathy 5. win号 6. Nina# 7. mystery 8. xxeee 9. Brinleyyyyy（Jane之狗版 10. Annie 11. 鹿鹿lu 12. Stella X,2026/09/22,6 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 哈苏Hasselblad 深圳交流2群,[26 messages] 夏同: [Photo],2026/09/22,26 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 内,HOMEMADE: 学习,2026/09/22,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 英菲carpool2⃣群,[34 messages] 多伦多小伦敦免费出租房屋无中介费: 🎹流行音乐考级换高中学分老师/酒店灯光音响师兼职Carpool顺风车SUV也可包车：
+25号周五晚回滑铁卢/伦敦Carpool
+26号周六晚回滑铁卢/伦敦Carpool
+27号周日回滑铁卢/伦敦Carpool（任意时间）
+28号周一滑铁卢/伦敦去多伦多（任意时间）
+30号周三上午伦敦/滑铁卢去多伦多 
+10月17号周六下午/晚回滑铁卢/伦敦
+10月18号周日上午伦敦/滑铁卢去多伦多 晚上7点回滑铁卢伦敦
+微16478725889☎️6478725889
+🧳小伦敦行李寄存🛅服务 ,2026/09/22,34 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 戴纳索是原神,[8 messages] 忘川之主: [Sticker],2026/09/22,8 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 周日汤泉,JIAOJIE-mmmmm: 荟,2026/09/22,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: WeChat Team,[Link] 登录操作通知,2026/09/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 985-滑铁卢撤课-26.8.26,感恩啊,2026/09/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 潘岩Charlie,跟我给你的差不多,2026/09/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Hema留学申诉,对，没给理由，你等老师回复吧,2026/09/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Minimized Groups,1 unread message(s),GoWindsor用车伍,：🚙提供carpool🚙
+
+9月23日星期三，温莎到多伦多，中午12点到一点离开温莎大学
+
+微信或电话: 416-357-6965
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Leon,嗯呐,2026/09/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Super Duolingo Family Pack,爱妻: [Sticker],2026/09/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 安安老师 @跃为教育,🔥【阴魂不散：当AI让木马学会“借尸还魂”】
+
+💻 当你依赖的AI工具成为木马“合法”帮凶，你的服务器可能早已被24小时远程“遥控”
+
+⏰ 今晚19:00，三更老师独家拆解
+
+👉 限时直播锁定： https://bfjlk.b.gzfeice.net/p/AzyxjN
+
+📌 直播互动+即时实践，仅此一场，错过不留哦～,2026/09/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 客服002 @宁夏芮芮餐饮娱乐有限公司,[Photo],2026/09/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 张凯, MID, CuSO4,张凯: 吊在哪,2026/09/21,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: UW🐰Linda学姐,嗯嗯看到啦,2026/09/21,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 妈妈,后面再没有了,2026/09/21,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 滑铁卢kwcg租房二手闲置群,[12 messages] Shirley Tian 647-889-4886: [Photo],2026/09/21,12 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 🦢2023滑铁卢新生答疑交流群,Shawn - 2028civil: 提供周五下午/晚上从loo到米西的cp 周日上午从米西到loo的cp 沿途可接 时间灵活,2026/09/21,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 悟小空-年轻人的租车选择 @悟空租车,[Mini Program],2026/09/21,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 滑铁卢大学-腾讯27届校招交流群.,[5 messages] 暖阳: [Photo],2026/09/20,5 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 宁人,[谢谢],2026/09/20,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 🇨🇦Explore Canada 8️⃣,[5 messages] Dong～龙菲: 你可以问问,2026/09/20,5 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 张凯,我晚一点换,2026/09/20,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Alex,笑死国家打击！,2026/09/20,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 符法弟子群(请勿聊天),"小井同学"与群里其他人都不是朋友关系，请注意隐私安全,2026/09/19,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 六位帝皇完,叶润芃: [Sticker],2026/09/19,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 小林捞汁 滑铁卢,[15 messages] 小林捞汁店小二: 自取在这里噢～,2026/09/18,15 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Neil,[Sticker],2026/09/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 卡洛斯,[Photo],2026/09/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 丁✌️,可以,2026/09/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 軒,你都看啥自学,2026/09/16,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 张子晴,终于,2026/09/16,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 飞速集运3,哈喽～打扰啦🙂
+想起您之前了解过寄送的相关事宜。
+很多普通渠道寄不了的东西我们都可以处理，支持双清关。
+像液体膏体、带电物件、美妆护肤品、植物、白酒、生活用品，还有大件家具都能安排。
+如果近期有寄东西的打算，可以找我给您核算方案￼,2026/09/15,1 unread message(s)
+                ROLE: AXImage
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 大疆-李欢欢-DJI大疆授权体验店(银川金凤万达) @DJI大疆,✨出行拍摄首选｜大疆Nano & Action系列
+两款都小巧便携，旅游爬山随身无负担
+▫️Nano：体积最小，配件丰富，自带128G内存，随手记录家庭日常
+▫️Action：续航优秀，挂拍效果好，户外拍摄更稳
+欢迎到店体验，想了解详情随时私信！,2026/09/15,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 李志浩,很正常啦,2026/09/14,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Massey/ Ms.Chen 周一下午和周3,Ms. Tina Chen: 转发,2026/09/14,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Lee's 富丽轩 5199690333,罗朗: [Mini Program],2026/09/13,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 😽,没啥盐味,2026/09/13,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 飞狗,如何,2026/09/13,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 👩‍🌾农村包围城市互助群,宁人: 我也不能一直背吧,2026/09/13,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 贵阳,爱妻: [Link] 为了这一场万家灯火，我来到了千户苗寨,2026/09/13,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Jackey Zhang张恭喜,你人呢,2026/09/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 🚬🀄️🍺,冯轶斓: 这就是加拿大的神人吗,2026/09/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: YUAN,👌好的,2026/09/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 杨旭Francis,nm一排一样的脸,2026/09/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Eve王艺丹,你去抖音搜驾考宝典,2026/09/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Kzi,但是谢谢你帮我想着,2026/09/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 张婧苹,sad,2026/09/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 张欣怡,这,2026/09/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 风卡卡,嗯,2026/09/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Charles Feng（冯辰悉）,我到时候想办法,2026/09/11,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 徐老师,！！！,2026/09/11,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 程法一家亲,开锁 换锁 指纹锁专卖18195223249: 今天超级凉快,2026/08/31,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Lin,20多万？,2026/08/31,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 鲁大师,是我id的问题吗,2026/08/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Farm Jax 2028,就在我家在隔壁,2026/08/29,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Ricardo尤励卓,哦哦这么一说有印象了,2026/08/29,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 滑铁卢租房搬家机场接送Cp2群,。 ☁: 车找人 提供 明天周六 8.29多伦多/机场/密西/北约克/万锦  回  滑铁卢  carpool  带物,2026/08/28,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 夺子,我进不去呢,2026/08/20,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: MORTAL,我继续喊人,2026/08/20,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: R., 王桓宇, Jason王致,有无,2026/08/20,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 水卢居士,那个文书还挺长的,2026/08/19,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 水卢居士, North Ston,North Stone 留学教育 Kevin: 👌,2026/08/19,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 哈苏-穆程伟-DJI大疆哈苏概念店(西安大唐不夜城) @DJI大疆,[Photo],2026/08/19,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 赌鬼学院,Cat: 那要收敛一点了,2026/08/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 易思汇Lucas-您的专属留学管家,目前秋招已经开始，26年九月毕业到27年九月前毕业的同学可以开始投递了，同时寒假实习的岗位也已经开岗，有需要内推的同学随时滴滴哈,2026/08/17,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 侯彦博,不过有位置,2026/08/16,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 密西最大🏸羽球🏸天团➕ETC,[2 messages] 管理员-图图: @所有人 友友们明天下午6-8打球还有位置～,2026/08/15,2 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Sophie,哈哈哈哈哈哈哈,2026/08/14,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 777untitle,[Chat History],2026/08/14,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 易思汇Dave 您的专属客户经理🐳,[Sticker],2026/08/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Jason王致皓,喝点？,2026/08/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 夔.,？,2026/08/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Horizon°_S,好吧,2026/08/09,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 王彬彬,[感谢],2026/08/07,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 小猫哭,woyejuede,2026/08/07,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 司马张凯,亏贼,2026/08/04,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 李发,收到，谢谢￼,2026/08/03,1 unread message(s)
+                ROLE: AXImage
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Group,[Unsupported message. View it on phone.] ,2026/08/03,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 探店齁逼多 真假喜子说,R.: 打嘛,2026/08/02,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 土豆丝,宝子需要办理大会员吗,2026/08/01,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 粉刷匠,你真的好幼稚、、,2026/07/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 仲小堂-张杨路店 @上海仲小堂品牌管理有限公司,一年一度的三伏灸活动马上结束了￼￼￼
+
+暖宫驱寒的关元灸/悬灸
+原价298元/小时  
+限时特惠1800元=10次  3600=20次￼
+赠送一次30分钟筋膜刀
+
+扶阳固本的「火龙灸」
+原价428元/小时  
+限时特惠2680元=10次  5360=20次￼
+赠送两次30分钟筋膜刀
+
+⏳手慢无！超值名额限量开抢，线上一键锁定福利！三伏天养生不等待，错过再等一整年！
+有需要的可以联系我们赶紧抢购啦  开启元气满满的健康之旅！🎊
+​咨询电话：19370673301
+​支持在线充值办理哦～,2026/07/30,1 unread message(s)
+                ROLE: AXImage
+                ROLE: AXImage
+                ROLE: AXImage
+                ROLE: AXImage
+                ROLE: AXImage
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 帕鲁人,[Photo],2026/07/29,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 艾齿口腔·杨会 @银川艾齿口腔医院,[Photo],2026/07/28,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 承欢,谢谢宝宝,2026/07/28,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Star,没了解过这个,2026/07/28,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Albumin,行,2026/07/26,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 易思汇Dave 您的专属客户经理,易思汇Lucas-您的专属留学管家: 英美澳加新港 联申 怎么准备？ 1v1规划，助你拿Offer！
+硕士申请季将至，如有申请打算，可推荐有同校同专业成功案例的靠谱机构，帮咱们精准定校避坑。有需要随时联系～,2026/07/23,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 🇨🇦小林捞捞客服11-9PM,[Photo],2026/07/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: A0种花（原铁绝鸣洲终环）,朋友圈置顶的抽奖活动可以参与一下哦，可能忘记发了,2026/07/21,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 林逸,挺难打的,2026/07/21,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 须柯钧🐂🍺,懒,2026/07/19,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 小渡,你简直就是我互联网军师,2026/07/15,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Ben,西伯利亚,2026/07/14,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 售后-淘宝tb861166624  朱先生,wen～客服: 好了就行~  后续使用中遇到问题随时联系我们~  您这边是9月到期  您可以在8月底前联系续费~  以避免到期停机了~,2026/07/06,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 冯轶斓,就是没有天下胜景和冰咖,2026/07/06,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Sεαnζ,OK,2026/07/05,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 王桓宇, Jackey Zhan,王桓宇: 收到了,2026/07/04,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 清煌公一脉,四叔: 在陶港方言里都是存在的。“太鸡叫鸡，细鸡叫鸡儿嗯；太猪叫猪，细猪叫猪儿嗯；太牛叫牛，细牛叫牛儿嗯；太簸箕叫簸箕，细簸箕叫考盆嗯；太锅叫锅，细锅叫二更嗯；大碗叫碗，细碗叫洼嗯；太酒杯叫酒盅，细酒杯叫酒斟嗯；浴巾叫毛巾，面巾叫粉嗯；太人叫人，细囝叫囝认嗯......”这是阳新方言里一个典型的段子，翻译出来就是：长大的鸡就叫鸡，没长大的鸡就叫小鸡；长大了的猪就叫猪，没有长大的猪就叫小猪；长大了的牛就叫牛，没有长大的牛就叫小牛；较大的簸箕就叫簸箕，较小的簸箕就叫考盘；较大的铁锅就叫锅，较小的铁锅就叫二锅；较大的饭碗就叫碗，较小的饭碗就叫小碗；较大的酒杯叫酒盅，较小的酒杯就是小酒盅；用来洗澡的毛巾就叫毛巾，用来洗脸的小面巾就叫小毛巾；长成大人的人就叫人，还没长大的小孩就叫小人儿。从这里可以看出，陶港方言里把“大”和“小”分得很清楚。
+
+
+陶港方言里对人的称谓不同于富池金镶园。称父亲为“姨”；称母亲为“母”；称兄叫“各”；称弟叫“呔”（tai念第三声）；称姐姐为“贾”；称妹妹为“麦”；称叔父为“叔姨”；称姑姑为“姑鸟嗯”，把“鸟嗯”两字念成一个字，像是在舌尖转了一个弯似的。如果说我姑姑找了一个男朋友，则会念成“鄂鸟嗯找了一个贾粉嗯”。陶港人把我念成鄂，“贾粉嗯”是姐夫的读音，这里表示男朋友的意思。
+
+
+在陶港方言里将“一小堆”念成“一砣”，如果说那里有一小堆土，陶港方言则说成是“呐列有一砣泥巴”。“呐列”是那里的读音，“泥巴”是土的意思。对于“大小”分辨，在陶港方言里还有一种表达方式，如说一个“大碗”，则叫一个“海碗”；如果说一个地方很大，陶港方言表示是“一个海样太”；如果表示有好多意思，陶港方言说“个海喂多”。在表达小的用语上，以“一捻”表示一点点。如要表达“一点都不好”这个意思，则说成“一捻都不好”。把“一点都不喜欢”说成是“一捻都不喜”。如果说是事情还有一点点没有完成，则说成是“快好了，还有一捻捻”。
+
+
+陶港方言在表达对一个事物的形容时，喜欢用“裸”字作衬词。如“过裸估哥说”，这是对别人说话不服周，以为对方说话离谱。“合裸险”是““合裸行”的语音读法，它表达的是“很不错”的意思。“冲裸好”是“冒尖”的意思；“爱裸好”是“爱面子”的意思。如果夸赞别人有本事，会说“哎哟，真不裸拐！”假如这句话说得半阴半阳的，则具有讽刺的味道，如“嗯果不裸拐，何还是果个样子摆”。意思是说，你这么有本事，怎么还是这个样子呢？,2026/07/03,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 🃏,丁✌️: [Sticker],2026/07/02,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 小杨卤卤（9am-11pm,谢谢谢谢，下回得算好日子聚会￼,2026/07/01,1 unread message(s)
+                ROLE: AXImage
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Jackey Zhang张恭喜,,你撤回了一条消息,2026/07/01,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: henry 王书恒,可以的老板,2026/06/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 大熊,你猜,2026/06/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 夺子, 秋咪（不熬夜版,秋咪（不熬夜版: [Sticker],2026/06/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: A 耍假旅行-歪歪,你好 6.27 贡嘎小环已成团 临时退出一人补位， 报名就优惠 280 元 ，您这边考虑一下不吖,2026/06/25,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 老管家表业,我刚刚听懂了,2026/06/23,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Gina,啊哈哈哈哈哈,2026/06/23,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Steven 胡翔煜,我一直用的香水牌子新出的香，可能是不是一个工厂的哈哈,2026/06/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 宝宝巴,Eve王艺丹: [Photo],2026/06/21,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 爱妻, 潘岩Charlie,潘岩Charlie: 不知道现在起没,2026/06/21,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 暮光转转转酒吧,天见月希_Mitsuki: [Sticker],2026/06/19,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: AO響响 仙仙,[Sticker],2026/06/19,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 赵嘉曦 Jack,行,2026/06/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: File Transfer,[File] PicACG-v2.5.85-unsigned.ipa,2026/06/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 半糖潮牌乐乐,618年中活动最后两天
+Dunk 九个配色 特价199💰
+椰子350 特价199💰
+鬼冢虎 特价199💰
+LV Trainer 特价588💰
+空军一号 黑白特价199💰
+阿迪 贝壳头  黑白特价199💰
+全场单双95折 两双9折 特价不参与折扣
+感谢看着我一路走来的老客户们，除了靠谱还是靠谱！
+
+群发打扰请见谅￼,2026/06/18,1 unread message(s)
+                ROLE: AXImage
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 杨光裕,杨光裕,2026/06/17,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Tony丁溥渊,kk,2026/06/16,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 锅6,[Sticker],2026/06/16,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 丁✌️, 冯轶斓,人巨jb多,2026/06/15,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 響会员俱乐部,[Video],2026/06/11,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 官方客服 @集好家海外租房APP,[Photo],2026/06/11,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Y.,[Transfer] Refunded by friend,2026/06/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 轻居蓝朋友（上海浦东金桥地铁站轻居酒店） @轻居,您好,2026/06/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 260119-127 588航天之星,"财务小爽@渡渡鸟电竞"已成为新群主,2026/06/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 姜宇浩,我通过了你的朋友验证请求，现在我们可以开始聊天了,2026/06/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 踏骨1号云顶lol租号首充20禁帮租,【主动下号】
+编号：198
+用时：123分钟
+消费：8
+余额：10.0
+微信充值直接转账即可！小小小本生意概不赊账，请24小时内补齐余额！！再次使用重新发编号下单！,2026/06/07,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 陈叔叔,感觉能平静很多,2026/06/07,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: KtkT猫,Jackey Zhang张恭喜: 你给我吃行不行,2026/05/29,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 703無菜单·波厨,好的哦,2026/05/29,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 武少睿David,okk,2026/05/29,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 船说•C++零基础到高级2️⃣| 课后答疑,【领航员】Bili姐: [Photo],2026/05/28,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 喻诗媛,可以哩,2026/05/20,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 杭州party time,早睡早起: [Photo],2026/05/19,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 哈苏 王茂杰,每天都爽的不行,2026/05/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 艾齿口腔黄文华,差不多10-15分钟到,2026/05/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 郭梅金 @嗲妞文化传播,[Photo],2026/05/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 丁✌️, 贺鹏飞,晚安家人,2026/05/17,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 贺鹏飞,还年轻呢  ,2026/05/16,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 禾塍烧卖（南德店）,￼￼￼好的好的，谢谢，马上放速冻，冻起来明天吃。,2026/05/16,1 unread message(s)
+                ROLE: AXImage
+                ROLE: AXImage
+                ROLE: AXImage
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 接着奏乐接着,锅6: 权威这一块你太权威了,2026/05/15,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 乔婉婷,哈哈是的,2026/05/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 谈安安, Lance🦉,Lance🦉: 哈咯 新的一年申请开放了 如果你spring 上课的话 我们可以再帮你申请 @CuSO4 ,2026/05/11,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: O……O……OW,酋长要欧起来: [Sticker],2026/05/11,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 西域摩界摩托车驾考-小胖教练,好的,2026/05/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 爸爸,住的地方坐地铁挺方便的，就在门口,2026/05/07,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Jacquelineee肖箐雨,3q,2026/05/07,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 武汉科锐逆向-倪老师,好的👌🏻,2026/05/07,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 朱志文,小事情,2026/04/20,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 派大星,顶级版本,2026/04/19,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 李竞择,ok 加油兄弟,2026/04/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Felix 陈宇翔,[Video],2026/04/17,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 人民的好干部,徐老师: [Video] 《暗黑破坏神Ⅳ》国服限时免费领取4月28日开启,2026/04/17,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Xavier梁智滔,nb,2026/04/16,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: SEPT,我来看东西,2026/04/14,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 摄影小分队,"不发脾气只发财"邀请"Jupiter·Lark."加入了群聊,2026/04/12,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 白巧,[Sticker],2026/04/11,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 少年柳然,[Photo],2026/04/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 希希,[Unsupported message. View it on phone.] ,2026/04/08,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: banana shop,我们家对第一次预约的是不收取定金的。但同时对放鸽子的会直接爆黑。 当然您可能有多个号并不在乎。但对于我们来说 也只有这点办法了,2026/04/08,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 李孟雪,我的妈,2026/04/06,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Sεαnζ, 武少睿David,ok,2026/04/06,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: dunnoe,收费就算了  打扰了 谢谢了,2026/04/02,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Lester,顺其自然吧,2026/04/02,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 程雪泥,好,2026/04/01,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: loo有摄影爱好者吗,ARROW ins：ahhykz: [File] Canon to sell - Frank.pdf,2026/03/31,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Plan A,那很灾难了,2026/03/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 飞狗, 须柯钧🐂🍺,须柯钧🐂🍺: 行,2026/03/24,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Tyler,上岸就好了,2026/03/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Marco （M.L.） @GLLLY Group,https://docs.google.com/forms/d/1oU6-rsex22KQ9AfRxKUIlNE_k03XfnHXtgYOU4gcNcQ/edit?ts=693a635b
+2026年报税季开始啦，您可以填写上面的表单，填写完毕然后和我沟通就可以啦,2026/03/16,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: dzh,算错日子了,2026/03/15,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 刘奕洋,对,2026/03/14,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 周婉婷,谢谢谢谢～,2026/03/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: sky于天润,重生之我是石油国国主之子
+
+父王遭空袭身亡那夜，我被革命卫队从废墟中刨出。
+大洋彼岸的金毛总统正狂发推文：“这是伟大的胜利！”
+敌国总理在哭墙前许诺：“将追杀所有继任者。”
+当象征着权力的圣袍披在我颤抖的肩膀上时，
+我耳边响起上一世临终前的呢喃——
+这一次，绝不让能源海峡落入敌手。
+
+---
+
+1
+
+炮弹砸进王宫的那一刻，我正在地下五十米的指挥中心看华尔街日报。
+
+头顶传来沉闷的巨响，像巨人的拳头一下下砸在大地上。防爆门剧烈震颤，尘土簌簌而下。我放下报纸，屏幕上弹出一条快讯：【突发】美军F-35战机空袭石油国首都，目标直指王宫……
+
+下一秒，画面切换成雪花。
+
+我站起身，整了整西装袖口。上一世经历过同样场景的我，知道接下来会发生什么：父亲会死，王储哥哥会死，两个妹妹都会死。而我，会在七天后被革命卫队从废墟里挖出来，被迫披上那件染血的圣袍。
+
+“殿下！”卫队长阿齐兹冲进来，满脸烟尘，“快跟我走，还有秘密通道——”
+
+“不必了。”
+
+我坐回椅子上，给自己倒了杯红茶。
+
+阿齐兹愣住了。
+
+我看着他年轻的脸。上一世，这个忠心的卫队长会在三小时后被一枚钻地弹炸成碎片，临死前还用身体护着一具早已冰冷的遗体——那是我。
+
+但此刻，我只是指了指对面的椅子：“坐下，喝茶。”
+
+“殿下？！”
+
+“坐。”
+
+外面又一声巨响。阿齐兹脸色煞白，但还是服从地坐下了，半个屁股悬在椅子边缘。
+
+我端起茶杯，看着杯中晃动的暗红色液体。
+
+上一世，我活了五十六年。在位二十三年，打过两场战争，失去过三座城市，最终在逃亡路上被无人机锁定。临死前，我听到收音机里传来敌国总理的声音：“石油国的威胁已永久消除。”
+
+然后我睁开眼，发现自己回到了父亲遇刺的这一天。
+
+时间是2026年3月1日，凌晨三点。
+
+“殿下，”阿齐兹颤抖着问，“我们……我们就这么等着？”
+
+“等着。”我说，“等着他们来请我出去。”
+
+“可是王上那边——”
+
+“父亲已经死了。”
+
+阿齐兹的脸彻底失去血色。
+
+我把杯中茶一饮而尽。苦涩滚过喉咙，和记忆里一模一样。
+
+“阿齐兹，”我放下茶杯，“记住今天的时间。三年后你会娶妻，妻子叫法蒂玛，你们会生三个孩子。五年后你会成为革命卫队总司令。八年后——”
+
+“殿下？”他茫然地看着我。
+
+我摆摆手，没再说下去。
+
+八年后的事，说了他也不信。
+
+上午十点，轰炸暂停。头顶传来挖掘机的轰鸣。阿齐兹跳起来，满脸惊喜：“殿下！是救援队！”
+
+我没动。
+
+半个小时后，防爆门被从外面切开。刺眼的光线涌进来，我眯起眼，看见几个模糊的身影踏过废墟，向我走来。
+
+为首那人满头白发，脸上还挂着泪痕，是革命卫队总司令苏莱曼。他身后跟着一群将军、毛拉、政府高官。
+
+他们在我面前站定。
+
+苏莱曼颤抖着手，从怀中取出一件东西。
+
+那是一袭黑色披风，上面沾着暗红色的血迹，领口处有一片焦黑的洞。
+
+父亲的披风。
+
+苏莱曼“扑通”一声跪下了。
+
+身后所有人齐刷刷跪倒，废墟上的碎石被膝盖压得咯吱作响。
+
+“殿下，”苏莱曼双手捧着披风，高举过头顶，声音哽咽，“王上归真了。王储殿下也归真了。您……您是我们唯一的希望。”
+
+我看着那件披风。
+
+血迹已经干透，变成深褐色。领口那个洞，是弹片穿透的位置。上一世，我也曾这样看着它，手足无措，泪流满面。
+
+然后我披上了它。
+
+用二十三年时间，把它从荣耀披成屈辱，从希望披成绝望。
+
+“殿下？”苏莱曼抬起头，眼中带着不安。
+
+我伸出手，接过披风。
+
+很轻，比记忆里轻得多。
+
+“他们在哪？”我问。
+
+苏莱曼一愣：“什么？”
+
+“父亲。哥哥。两个妹妹。”
+
+他低下头，肩膀微微颤抖。
+
+“还在……还在废墟下。”
+
+我把披风放在椅子上，站起身。
+
+“带路。”
+
+“殿下？您不用去——”
+“带路。”
+
+我越过他，踏出指挥中心。
+
+阳光刺目。空气中弥漫着焦糊味、血腥味、硝烟味，还有某种更古老的气味——那是石油的味道，这座城市的血液，也是它的诅咒。
+
+王宫已成废墟。
+
+我曾经长大的地方，如今是一堆扭曲的钢筋水泥。推土机正在清理瓦砾，橘红色的搜救服在灰白色的废墟上格外刺眼。
+
+有人抬着担架从旁边经过。白布下露出一只手，很小，带着一只银镯子。
+
+我认出那只镯子。
+
+妹妹十二岁生日时，父亲亲手给她戴上的。
+
+我站在原地，看着那只手消失在视野里。
+
+苏莱曼跟上来，欲言又止。
+
+“殿下，美国那边……金毛总统刚刚发了推文。”他递过手机。
+
+屏幕上，一条推文跳进眼睛：
+
+“伟大的胜利！ terrorists 的头目已被清除。伊朗——哦不，石油国的民众们，光明就在前方！”
+
+我划了划屏幕。
+
+下一条是以色列的声明，蓝色对勾后面跟着一行字：“总理在哭墙前承诺：任何继任者都将被列入追杀名单，无论他在哪里。”
+
+再往下滑。
+
+欧盟：呼吁克制。
+
+俄罗斯：谴责侵略。
+
+中国：停火止战，还中东以和平。
+
+和上一世一模一样。
+
+我把手机还给苏莱曼。
+
+“通知专家会议，”我说，“明天上午九点，我接受任命。”
+
+苏莱曼睁大眼睛：“这么急？殿下，按照惯例需要举行哀悼仪式，还需要和其他派别协商——”
+
+“没时间了。”
+
+我抬头看向天空。北方天际有一道淡淡的白色尾迹，那是美军侦察机留下的航迹云。
+
+“金毛总统不会给我们时间，”我说，“以色列不会给我们时间。专家会议里有人正在和西方联络，革命卫队内部有人想另立山头，南部那几个省已经在观望风向。”
+
+苏莱曼脸色变了。
+
+我转身看着他，这个在上一世陪我走到最后的老人。
+
+“告诉他们，”我说，“我不是在请求他们的支持。我是在告诉他们结果。”
+
+2
+
+第二天上午九点，专家会议。
+
+六十八名成员全部到齐。有些人在哭墙边的直播镜头里，有些人会议室里的。
+
+我站在主席台前，面前放着那件染血的披风。
+
+议长念完悼词，开始宣读决议草案。冗长的阿拉伯文，一半是赞美真主，一半是谴责敌人，最后一句才是重点：
+
+“……根据宪法第一百零七条，专家会议以压倒性多数推举已故国王之子为石油国新任元首。”
+
+压倒性多数。
+
+六十七票赞成，一票弃权。
+
+弃权的那个人，我知道是谁。
+
+上一世，就是他在三个月后叛逃西方，在电视上痛哭流涕地控诉“独裁政权”。而此刻，他正低着头坐在角落里，假装在认真看文件。
+
+议长看着我：“殿下，请您接受任命。”
+
+会议室安静下来。
+
+我看着那一张张脸。有些我认识，有些陌生。有些人会在未来的战争中死去，有些人会背叛，还有些人会坚持到最后。
+
+上一世，我在这里发表了一篇慷慨激昂的演说。我引经据典，我热泪盈眶，我发誓要继承父亲的遗志，保卫国家直到最后一滴血。
+
+然后用了二十三年，把那些誓言全部变成笑话。
+
+这一次，不说了。
+
+我拿起披风，披在肩上。
+
+黑色的羊毛蹭过脸颊，带着淡淡的硝烟味和血腥味。很沉，比昨天更沉。
+
+“我接受。”
+
+就两个字。
+
+会议室里响起稀稀拉拉的掌声。有人交换眼神，有人皱起眉头。
+
+议长清了清嗓子：“殿下……您要不要再说几句？”
+
+我看着那个角落里低着头的人。
+
+“告诉他们，”我说，“从今天开始，霍尔木兹海峡对所有未经许可的船只关闭。”
+
+会议室炸锅了。
+
+“殿下，这会引起国际社会——”
+
+“殿下，我们需要考虑美国的反应——”
+
+“殿下，我们的海军——”
+
+我抬起手。
+
+安静了。
+
+“金毛总统说，我们活不过两周。敌国总理说，要追杀所有继任者。”我看着他们，“让他们来。”
+
+走出会议室时，苏莱曼追上来。
+
+“殿下，有件事……”
+
+“说。”
+
+“革命卫队情报处截获一条消息。有人正在和以色列方面接触，愿意提供您的行踪信息。”
+
+我停下脚步。
+
+“那个人的代号是什么？”
+
+苏莱曼犹豫了一下：“‘侯赛因’。”
+
+角落里那人的名字。
+
+上一世，他叛逃前用的也是这个代号。
+
+“继续监视，”我说，“不要惊动他。”
+
+“是。还有一件事，中国那边来了紧急照会，询问海峡关闭是否针对中国油轮？”
+
+我想起上一世那些被堵在波斯湾里的油轮，想起那些焦灼等待的中国船长，想起战后统计里那一行小字：“对华石油出口下降67%”。
+
+“单独回复他们，”我说，“中国的油轮，可以过。”
+
+苏莱曼一愣：“殿下，这不合适吧？美国人肯定会——”
+
+“美国人？”
+
+我笑了。
+
+“让他们去找中国谈谈。”
+
+3
+
+三天后，美军第五舰队进入霍尔木兹海峡。
+
+十二艘战舰，排成战斗队形，舰载机在头顶盘旋。金毛总统在推特上直播：“如果他们敢开火，就会见识到地狱！”
+
+我坐在临时指挥所里，看着屏幕上的实时画面。
+
+“殿下，”苏莱曼满头大汗，“我们的导弹已经瞄准了。只要您下令——”
+
+“不急。”
+
+“可是他们马上要进入领海了——”
+
+“让他们进。”
+
+苏莱曼急了：“殿下！”
+
+我摆摆手，指着屏幕上的某处。
+
+“看到那艘驱逐舰了吗？那是‘阿利伯克’级，上面带着‘战斧’巡航导弹。如果现在开火，他们会立刻反击，我们的沿海设施会被全部摧毁。”
+
+“可是——”
+
+“让他们再靠近一点。”
+
+舰队继续前进。
+
+十海里。
+
+五海里。
+
+三海里。
+
+苏莱曼的手已经在发抖。
+
+我盯着屏幕，看着那艘驱逐舰的舷号。
+
+DDG-112。
+
+上一世，就是这艘船发射的导弹炸死了我哥哥。
+
+我拿起对讲机。
+
+“二号阵位，准备。”
+
+对讲机里传来回应：“二号明白。”
+
+三秒钟后，海峡北岸的山坡上，突然亮起几十个光点。
+
+不是导弹。
+
+是探照灯。
+
+雪亮的光柱刺破夜空，齐刷刷照向美军的舰队。紧接着，山顶的扬声器响起巨大的声音，用英语一遍遍重复：
+
+“你们已进入石油国领海。请立即转向。重复，请立即转向。”
+
+舰队阵型乱了。
+
+探照灯太亮，舰桥上的人根本看不清方向。几艘军舰开始减速，互相之间差点撞上。
+
+“殿下，”苏莱曼惊呆了，“这……这是什么战术？”
+
+我没回答，只是盯着屏幕。
+
+三分钟后，美军舰队开始后撤。
+
+消息传遍全球时，我正在吃晚饭。苏莱曼冲进来，满脸难以置信。
+
+“殿下！金毛总统发推了！”
+
+我接过手机。
+
+屏幕上，一条新推文：
+
+“基于人道主义考虑，我军暂缓进入海峡。石油国的新领导人应该明白，和平是唯一的选择。”
+
+我放下手机，继续吃饭。
+
+“殿下，”苏莱曼小心翼翼地问，“您……您怎么知道他们不会开火？”
+
+我嚼着羊肉，没有回答。
+
+有些事没法解释。
+
+比如我知道，再过四十八小时，联合国就会通过一份停火决议。再过七十二小时，中国会派特使来访。再过一周，俄罗斯会悄悄送来一批防空系统。
+
+因为上一世都是这么发生的。
+
+只不过那时候，我什么都不知道，每天都在恐惧中发抖，眼睁睁错过所有机会。
+
+这一次，不一样了。
+
+窗外传来欢呼声。德黑兰——不，石油国的民众涌上街头，挥舞着国旗，高喊着我的名字。
+
+苏莱曼站在窗前，眼眶湿润。
+
+“殿下，您创造了奇迹。”
+
+我看着窗外那些兴奋的脸。
+
+一群年轻人正在点燃烟花，彩色的光芒照亮夜空。有人在哭，有人在笑，还有人举着我的画像，一遍遍喊着口号。
+
+“奇迹？”我摇摇头。
+
+真正的奇迹还没开始呢。
+
+桌上摊着一份地图，霍尔木兹海峡那条狭长的水道被我用红笔圈了起来。旁边压着一张照片，上面是废墟里那只带着银镯子的小手。
+
+我把照片收进抽屉，起身走到窗前。
+
+苏莱曼还在看着那些欢呼的人群。
+
+“将军，”我说，“通知革命卫队，明天开始演习。”
+
+“演习？殿下，战争不是暂停了吗？”
+
+我看着北方天际那道白色的航迹云，摇了摇头。
+
+“暂停？”
+
+我指向窗外那片欢腾的海洋。
+
+“金毛总统说，他还会回来的。”
+
+“而且这一次，他会带上更多的人。”,2026/03/09,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 小石,了,2026/03/06,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 瑶瑶（不收转账）,什么价格呀,2026/03/06,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 邹梅梅,我说什么了？,2026/03/04,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 晔子旬,策划还是很当人的,2026/03/04,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 段思巧,谢谢弟弟,2026/03/03,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: LaodiTeachTip,你进bios给我打视频过来,2026/03/02,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 周六 lions 7-10（午夜),[3 messages] 飞鱼卓玛: #接龙
+
+周六 2月28日 lions 7-10PM $13/人，入场付给前台。5片场地，30人满。31以后为WL，四人以上默认为参加8-10PM加场（$10/人）取消请在周四前🫶
+例 Lions
+
+1. 莱恩斯羽毛球俱乐部LionsBadminton
+2. 罗米鱼🐟
+3. 罗米鱼🐟 +1
+4. Lisha酱
+5. Anna Lu
+6. Lisha酱 +1
+7. JasmineYoo
+8. JasmineYoo +1
+9. 老陈醋
+10. Tommy
+11. 飞鱼卓玛（8-10）
+12. 
+13. Gavin
+14. 😱sky （830到关门）
+15. 安靜
+16. 安靜 +1
+17. 缪可加盐
+18. 咖啡因
+19. baiting
+20. cj
+21. Shoree
+22. Jeff
+23. 我
+24. 我 +1
+25. Ishmen
+26. 瓜瓜
+27. m
+28. L
+29. Kai
+30. 珍珠
+31. 矇Ken＿阿烦
+32. Philip
+33. 老刘
+34. Cyrus (8pm - 10)
+35. Rachel (8pm - 10)
+36. Braeden (8pm - 10)
+37. Derek (8pm - 10)
+38. Sa (8pm - 10)
+39. Njay (8pm - 10)
+40. 小刘
+41. RPGhy
+42. Kerri
+43. Henry Ni
+44. Christina_jxw,2026/02/27,3 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 赵瑞琪,我还问lin想去找你还是来dt呢,2026/02/27,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 杨芮,加油，老哥,2026/02/27,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 渡渡鸟客服小皮-花笙爱赌桥 @渡渡鸟电竞,[Link] 𝒟𝓊𝓊𝒞𝓁𝓊𝒷|新春福利！(9.9保688),2026/02/13,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 徐誓宏,我真的是服了,2026/02/11,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Eason段,啊好吧,2026/02/11,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 滑铁卢1.31号截单取货群,快递配送: 可以的～,2026/02/11,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 快递配送,[好],2026/02/11,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Eason,[Photo],2026/02/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 【BB】川康同学-DBC加拿大实习咨询群,Terence徐 @DBC Senior Consultant: 国内的话 目前我建议可以做辅导，内推+辅导投递的,2026/02/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: EZ-Gina 🌻|求职,你已添加了好大一口纯牛奶，以上是打招呼的消息。,2026/02/08,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 川康同学EZC加拿大实习规划,Gina: 同学可以先添加一下我哈￼,2026/02/06,1 unread message(s)
+                ROLE: AXImage
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: LX363 滑铁卢转UBC 咨询,校长詹姆士: 好的,2026/02/06,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 李兆麟,[Sticker],2026/02/06,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Wenzhi,哈哈哈哈哈,2026/02/05,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: PeRo客服涵子(早8-晚18 @星炜客服,好嘟,2026/02/04,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: XD,游戏麦用不了的话,2026/02/04,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 民间法谈2群,群主"夏目ヒカル"已解散该群聊,2026/02/03,1 unread message(s),Mute Notifications
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 企鹅物流-CuSO4滑铁卢服务群,收到,2026/01/31,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: AW,ye,2026/01/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Tt.,[Video],2026/01/28,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 570-滑铁卢撤课-25.12.17,方案策划部-Jason: 应该没啥问题,2026/01/27,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 渡渡鸟电竞客服小皮 @渡渡鸟电竞,由于工作变更，渡渡鸟客服小豹@渡渡鸟电竞将在24小时后添加为你的企业微信联系人，接替 渡渡鸟电竞客服小皮@渡渡鸟电竞 继续为你提供服务。,2026/01/27,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: DJI大疆哈苏概念店(上海港汇恒隆) @DJI大疆,[Photo],2026/01/25,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Melody,哈哈哈哈哈哈有点儿魔鬼了,2026/01/24,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 国际物流Seven🍃,可以的 ,2026/01/24,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 神驹电竞（没回弹语音）,[Sticker],2026/01/22,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 612-滑铁卢撤课-26.1.10,方案策划部-Jason: OK,2026/01/19,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Toby,[OK],2026/01/19,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Eric,必须的,2026/01/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 260110-34 塔主588,鹿羽柔ぃ: [Sticker],2026/01/10,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 王佳蕊cecilia,哈哈哈,2026/01/09,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 590-滑铁卢argue提分-25.12.24,这个就是另一门回的啊,2026/01/09,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Shu,嗯哼,2026/01/07,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 美国哥,无所谓的 微信会出手,2025/12/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 理发店,[Voice],2025/12/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 张美军,我歇了,2025/12/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 583-滑铁卢argue提分-25.12.22,行,2025/12/26,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 胡滨棋,行,2025/12/26,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 🇨🇦JiYu Tech电脑实体店12-8,嗷嗷没问题老板,2025/12/26,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 一只叫肖恩的羊,okk,2025/12/25,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 🎄,宁人: 哈哈哈哈哈哈哈哈哈哈,2025/12/25,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 芃芃,你已添加了leaf，以上是打招呼的消息。,2025/12/21,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: pero存在,那就行哥,2025/12/20,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 辰星国际 | 留学,了解了，我拉我们对应的老师进来和您直接沟通,2025/12/18,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Ricardo尤励卓, dzh,,哦哦这样啊,2025/12/17,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Ethan 魏奕敏,我先抑郁症看看,2025/12/17,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: Jason,[Sticker],2025/12/15,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: PeRo遥遥（请假中下单找存在） @星炜客服,由于工作变更，PeRo存在@星炜客服将在24小时后添加为你的企业微信联系人，接替 PeRo遥遥（请假中下单找存在）@星炜客服 继续为你提供服务。,2025/12/15,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 猪脚饭重度依赖,还可以接受,2025/12/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: PeRo客服吉利（中午12点到晚上10点）今天休息 @星炜客服,不知道1 哥 ,2025/12/12,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 龚老师,如此疯狂,2025/12/04,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 李鑫洋,天才GPT,2025/11/30,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 客服小鱼4（已封号请联系公粽号其他客服） @以介文化,哈咯板板，欢迎来到杰驰电竞~ 我是客服小鱼，PC还是手游，可以把需求和我说一下哦（未成年人禁止消费）,2025/11/28,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: zero°,然后成都喝多了就去上海,2025/11/28,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 赏金猎人工会大管家 @奥福来了,[Photo],2025/11/26,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 《赏金猎人工会》北美管家 @奥福来了,让大家久等了！帮帮APP现在正式上架海外苹果商店了！大家使用海外id登陆苹果商店搜索 帮帮-留学生赏金猎人公会 APP头像是戴帽子的黑色马头！辛苦大家等待了！安卓的用户扫下面的二维码拉群我会给大家发邀请链接！有什么下载上遇到问题的可以私聊我！,2025/11/26,1 unread message(s)
+          ROLE: AXRow
+            ROLE: AXCell
+              ROLE: AXRow
+              TITLE: 马溢雯,穿这个了,2025/11/24,1 unread message(s)
+          ROLE: AXColumn
+        ROLE: AXScrollBar
+        VALUE: 0
+          ROLE: AXValueIndicator
+          VALUE: 0
+          ROLE: AXButton
+          ROLE: AXButton
+          ROLE: AXButton
+          ROLE: AXButton
+      ROLE: AXButton
+      DESC: New Chat
+      ROLE: AXSplitter
+      VALUE: 260
+      ROLE: AXSplitGroup
+        ROLE: AXScrollArea
+          ROLE: AXTable
+          DESC: Messages
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻Said:等打视频再跟你说吧
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻Said:打字有点费劲
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: Yesterday 00:45
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: MeSaid:好吧
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: MeSaid:那我睡了哦
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻Said:睡吧 晚安哦
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: MeSaid:晚安老婆
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: MeSaid:爱你
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻Said:爱你老公
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻:Sent aSTICKER
+                  ROLE: AXImage
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: Me:Sent aSTICKER
+                  ROLE: AXImage
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: Yesterday 08:53
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻:Sent aPhoto
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: Yesterday 09:59
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻:Sent aChat History,六六: 想了解下，你12月旅游，假请好了吗？
+Cathy: 还么有唉
+Cathy: 因为不确定 签证办不办的下来
+Cathy: 咋啦
+                  ROLE: AXStaticText
+                  VALUE: Cathy和六六的聊天记录
+                  ROLE: AXStaticText
+                  VALUE: 六六: 想了解下，你12月旅游，假请好了吗？
+Cathy: 还么有唉
+Cathy: 因为不确定 签证办不办的下来
+Cathy: 咋啦
+                  ROLE: AXTextArea
+                  VALUE: Chat History
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: Yesterday 11:34
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: Me:Sent aPhoto
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: Yesterday 22:39
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: MeSaid:宁夏回族自治区银川市兴庆区天平街观湖壹号6-3-602
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: MeSaid:18169587676
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: Yesterday 23:26
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: Me:Sent aChat History,CuSO4: [Photo]
+CuSO4: 这他妈写的啥玩意啊
+CuSO4: [Photo]
+CuSO4: 他是不是不会拼了就写个首尾让我猜中间
+                  ROLE: AXStaticText
+                  VALUE: 群聊的聊天记录
+                  ROLE: AXStaticText
+                  VALUE: CuSO4: [Photo]
+CuSO4: 这他妈写的啥玩意啊
+CuSO4: [Photo]
+CuSO4: 他是不是不会拼了就写个首尾让我猜中间
+                  ROLE: AXTextArea
+                  VALUE: Chat History
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 02:21
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻Said:老公
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻Said:你睡觉前跟我讲一下
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: MeSaid:en ?
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻Said:我要忙一会了
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: MeSaid:为什么不给我打电话了
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 02:39
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻Said:aini
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 03:04
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻Said:老公 我在开会
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻Said:估计这个会要一个小时才能结束了
+            ROLE: AXRow
+              ROLE: AXCell
+                ROLE: AXUnknown
+                TITLE: 爱妻:Sent aPhoto
+            ROLE: AXColumn
+          ROLE: AXScrollBar
+          VALUE: 1
+            ROLE: AXValueIndicator
+            VALUE: 1
+            ROLE: AXButton
+            ROLE: AXButton
+            ROLE: AXButton
+            ROLE: AXButton
+        ROLE: AXButton
+        DESC: Details
+        ROLE: AXStaticText
+        VALUE: 爱妻
+        ROLE: AXSplitter
+        VALUE: 464
+        ROLE: AXButton
+        TITLE: Stickers
+        ROLE: AXButton
+        TITLE: Screenshot
+        ROLE: AXButton
+        TITLE: Screenshot menu
+        ROLE: AXButton
+        TITLE: Search Chat History
+        ROLE: AXButton
+        TITLE: Voice Call
+        ROLE: AXButton
+        TITLE: Video Call
+        ROLE: AXButton
+        TITLE: Attachment
+        ROLE: AXScrollArea
+          ROLE: AXTextArea
+          TITLE: 爱妻
+      ROLE: AXStaticText
+      VALUE: Field
+    ROLE: AXButton
+    ROLE: AXButton
+      ROLE: AXGroup
+    ROLE: AXButton
+  ROLE: AXMenuBar
+    ROLE: AXMenuBarItem
+    TITLE: Apple
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: About This Mac
+        ROLE: AXMenuItem
+        TITLE: System Information
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: System Settings…
+        ROLE: AXMenuItem
+        TITLE: App Store…, 7 updates
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Recent Items
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Applications
+            ROLE: AXMenuItem
+            TITLE: Archive Utility
+            ROLE: AXMenuItem
+            TITLE: Show “Archive Utility” in Finder
+            ROLE: AXMenuItem
+            TITLE: iPhone Mirroring
+            ROLE: AXMenuItem
+            TITLE: Show “iPhone Mirroring” in Finder
+            ROLE: AXMenuItem
+            TITLE: Microsoft AutoUpdate
+            ROLE: AXMenuItem
+            TITLE: Show “Microsoft AutoUpdate” in Finder
+            ROLE: AXMenuItem
+            TITLE: Phone
+            ROLE: AXMenuItem
+            TITLE: Show “Phone” in Finder
+            ROLE: AXMenuItem
+            TITLE: Preview
+            ROLE: AXMenuItem
+            TITLE: Show “Preview” in Finder
+            ROLE: AXMenuItem
+            TITLE: Reminders
+            ROLE: AXMenuItem
+            TITLE: Show “Reminders” in Finder
+            ROLE: AXMenuItem
+            TITLE: Script Editor
+            ROLE: AXMenuItem
+            TITLE: Show “Script Editor” in Finder
+            ROLE: AXMenuItem
+            TITLE: System Settings
+            ROLE: AXMenuItem
+            TITLE: Show “System Settings” in Finder
+            ROLE: AXMenuItem
+            TITLE: Tips
+            ROLE: AXMenuItem
+            TITLE: Show “Tips” in Finder
+            ROLE: AXMenuItem
+            TITLE: WeChat
+            ROLE: AXMenuItem
+            TITLE: Show “WeChat” in Finder
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Documents
+            ROLE: AXMenuItem
+            TITLE: Create_Fall_2026_Reminders.applescript
+            ROLE: AXMenuItem
+            TITLE: Show “Create_Fall_2026_Reminders.applescript” in Finder
+            ROLE: AXMenuItem
+            TITLE: CS245_F26_A01.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “CS245_F26_A01.pdf” in Finder
+            ROLE: AXMenuItem
+            TITLE: Fall_2026_Courses_v2.ics
+            ROLE: AXMenuItem
+            TITLE: Show “Fall_2026_Courses_v2.ics” in Finder
+            ROLE: AXMenuItem
+            TITLE: jev-jarvis-macos-v0.5.0.zip
+            ROLE: AXMenuItem
+            TITLE: Show “jev-jarvis-macos-v0.5.0.zip” in Finder
+            ROLE: AXMenuItem
+            TITLE: Lecture_Notes_F26.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “Lecture_Notes_F26.pdf” in Finder
+            ROLE: AXMenuItem
+            TITLE: note
+            ROLE: AXMenuItem
+            TITLE: Show “note” in Finder
+            ROLE: AXMenuItem
+            TITLE: Winter 2026_ Object-Oriented Software Development.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “Winter 2026_ Object-Oriented Software Development.pdf” in Finder
+            ROLE: AXMenuItem
+            TITLE: ZCK Resume.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “ZCK Resume.pdf” in Finder
+            ROLE: AXMenuItem
+            TITLE: ZCK_RESUME.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “ZCK_RESUME.pdf” in Finder
+            ROLE: AXMenuItem
+            TITLE: ZCK_RESUME.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “ZCK_RESUME.pdf” in Finder
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Servers
+            ROLE: AXMenuItem
+            TITLE: Macintosh HD
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Clear Menu
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Force Quit…
+        ROLE: AXMenuItem
+        TITLE: Force Quit WeChat
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Sleep
+        ROLE: AXMenuItem
+        TITLE: Restart…
+        ROLE: AXMenuItem
+        TITLE: Restart
+        ROLE: AXMenuItem
+        TITLE: Shut Down…
+        ROLE: AXMenuItem
+        TITLE: Shut Down
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Lock Screen
+        ROLE: AXMenuItem
+        TITLE: Log Out 少废话你GPA多少…
+        ROLE: AXMenuItem
+        TITLE: Log Out 少废话你GPA多少
+        ROLE: AXMenuItem
+    ROLE: AXMenuBarItem
+    TITLE: WeChat
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: About WeChat
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Proxy Settings...
+        ROLE: AXMenuItem
+        TITLE: Settings…
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Lock
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Services
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Activity Monitor
+            ROLE: AXMenuItem
+            TITLE: Allocations & Leaks
+            ROLE: AXMenuItem
+            TITLE: File Activity
+            ROLE: AXMenuItem
+            TITLE: System Trace
+            ROLE: AXMenuItem
+            TITLE: Time Profile Active Application
+            ROLE: AXMenuItem
+            TITLE: Time Profile App Under Mouse
+            ROLE: AXMenuItem
+            TITLE: Time Profile Entire System
+            ROLE: AXMenuItem
+            TITLE: Toggle Instruments Recording
+            ROLE: AXMenuItem
+            TITLE: Services Settings…
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Hide WeChat
+        ROLE: AXMenuItem
+        TITLE: Hide Others
+        ROLE: AXMenuItem
+        TITLE: Show All
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Feedback
+        ROLE: AXMenuItem
+        TITLE: Third-party support
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Quit WeChat
+        ROLE: AXMenuItem
+        TITLE: Quit and Keep Windows
+    ROLE: AXMenuBarItem
+    TITLE: File
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: New Chat…
+        ROLE: AXMenuItem
+        TITLE: Sticky/Unsticky
+        ROLE: AXMenuItem
+        TITLE: Mute/Unmute
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Migrate & Backup...
+        ROLE: AXMenuItem
+        TITLE: Close
+        ROLE: AXMenuItem
+        TITLE: Close All
+    ROLE: AXMenuBarItem
+    TITLE: Edit
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: Undo
+        ROLE: AXMenuItem
+        TITLE: Redo
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Cut
+        ROLE: AXMenuItem
+        TITLE: Copy
+        ROLE: AXMenuItem
+        TITLE: Paste
+        ROLE: AXMenuItem
+        TITLE: Paste and Match Style
+        ROLE: AXMenuItem
+        TITLE: Delete
+        ROLE: AXMenuItem
+        TITLE: Select All
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Find…
+        ROLE: AXMenuItem
+        TITLE: Spelling and Grammar
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Show Spelling and Grammar
+            ROLE: AXMenuItem
+            TITLE: Check Document Now
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Check Spelling While Typing
+            ROLE: AXMenuItem
+            TITLE: Check Grammar With Spelling
+            ROLE: AXMenuItem
+            TITLE: Correct Spelling Automatically
+        ROLE: AXMenuItem
+        TITLE: Substitutions
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Show Substitutions
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Smart Copy/Paste
+            ROLE: AXMenuItem
+            TITLE: Smart Quotes
+            ROLE: AXMenuItem
+            TITLE: Smart Dashes
+            ROLE: AXMenuItem
+            TITLE: Smart Links
+            ROLE: AXMenuItem
+            TITLE: Data Detectors
+            ROLE: AXMenuItem
+            TITLE: Text Replacement
+        ROLE: AXMenuItem
+        TITLE: Transformations
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Make Upper Case
+            ROLE: AXMenuItem
+            TITLE: Make Lower Case
+            ROLE: AXMenuItem
+            TITLE: Capitalize
+        ROLE: AXMenuItem
+        TITLE: Speech
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Start Speaking
+            ROLE: AXMenuItem
+            TITLE: Stop Speaking
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: AutoFill
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Contact…
+            ROLE: AXMenuItem
+            TITLE: Passwords…
+            ROLE: AXMenuItem
+            TITLE: Credit Card…
+        ROLE: AXMenuItem
+        TITLE: Start Dictation…
+        ROLE: AXMenuItem
+        TITLE: Emoji & Symbols
+    ROLE: AXMenuBarItem
+    TITLE: View
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: Make Bigger
+        ROLE: AXMenuItem
+        TITLE: Make Normal Size
+        ROLE: AXMenuItem
+        TITLE: Make Smaller
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Show Next Chat
+        ROLE: AXMenuItem
+        TITLE: Show Previous Chat
+        ROLE: AXMenuItem
+        TITLE: Jump to Next Unread Chat
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Enter Full Screen
+    ROLE: AXMenuBarItem
+    TITLE: Window
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: Minimize
+        ROLE: AXMenuItem
+        TITLE: Minimize All
+        ROLE: AXMenuItem
+        TITLE: Zoom
+        ROLE: AXMenuItem
+        TITLE: Zoom All
+        ROLE: AXMenuItem
+        TITLE: Fill
+        ROLE: AXMenuItem
+        TITLE: Center
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Move & Resize
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Halves
+            ROLE: AXMenuItem
+            TITLE: Left
+            ROLE: AXMenuItem
+            TITLE: Right
+            ROLE: AXMenuItem
+            TITLE: Top
+            ROLE: AXMenuItem
+            TITLE: Bottom
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Quarters
+            ROLE: AXMenuItem
+            TITLE: Top Left
+            ROLE: AXMenuItem
+            TITLE: Top Right
+            ROLE: AXMenuItem
+            TITLE: Bottom Left
+            ROLE: AXMenuItem
+            TITLE: Bottom Right
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Arrange
+            ROLE: AXMenuItem
+            TITLE: Left & Right
+            ROLE: AXMenuItem
+            TITLE: Left & Quarters
+            ROLE: AXMenuItem
+            TITLE: Right & Left
+            ROLE: AXMenuItem
+            TITLE: Right & Quarters
+            ROLE: AXMenuItem
+            TITLE: Top & Bottom
+            ROLE: AXMenuItem
+            TITLE: Top & Quarters
+            ROLE: AXMenuItem
+            TITLE: Bottom & Top
+            ROLE: AXMenuItem
+            TITLE: Bottom & Quarters
+            ROLE: AXMenuItem
+            TITLE: Quarters
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Return to Previous Size
+        ROLE: AXMenuItem
+        TITLE: Full Screen Tile
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Left of Screen
+            ROLE: AXMenuItem
+            TITLE: Right of Screen
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Remove Window from Set
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Chats
+        ROLE: AXMenuItem
+        TITLE: Contacts
+        ROLE: AXMenuItem
+        TITLE: Favorites
+        ROLE: AXMenuItem
+        TITLE: Chat Files
+        ROLE: AXMenuItem
+        TITLE: Moments
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Bring All to Front
+        ROLE: AXMenuItem
+        TITLE: Arrange in Front
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: WeChat (Chats)
+    ROLE: AXMenuBarItem
+    TITLE: Help
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+          ROLE: AXTextField
+          ROLE: AXTable
+          DESC: search result
+            ROLE: AXColumn
+        ROLE: AXMenuItem
+        TITLE: WeChat Help
+  ROLE: AXMenuBar
+    ROLE: AXMenuBarItem
+
+扫描完成，共检查 1558 个 UI 节点

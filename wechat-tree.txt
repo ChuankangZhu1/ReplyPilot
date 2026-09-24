@@ -1,0 +1,420 @@
+✅ 找到微信
+Name: WeChat
+Bundle: com.tencent.xinWeChat
+PID: 53804
+
+ROLE: AXApplication
+TITLE: WeChat
+  ROLE: AXMenuBar
+    ROLE: AXMenuBarItem
+    TITLE: Apple
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: About This Mac
+        ROLE: AXMenuItem
+        TITLE: System Information
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: System Settings…
+        ROLE: AXMenuItem
+        TITLE: App Store…, 7 updates
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Recent Items
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Applications
+            ROLE: AXMenuItem
+            TITLE: Archive Utility
+            ROLE: AXMenuItem
+            TITLE: Show “Archive Utility” in Finder
+            ROLE: AXMenuItem
+            TITLE: iPhone Mirroring
+            ROLE: AXMenuItem
+            TITLE: Show “iPhone Mirroring” in Finder
+            ROLE: AXMenuItem
+            TITLE: Microsoft AutoUpdate
+            ROLE: AXMenuItem
+            TITLE: Show “Microsoft AutoUpdate” in Finder
+            ROLE: AXMenuItem
+            TITLE: Phone
+            ROLE: AXMenuItem
+            TITLE: Show “Phone” in Finder
+            ROLE: AXMenuItem
+            TITLE: Preview
+            ROLE: AXMenuItem
+            TITLE: Show “Preview” in Finder
+            ROLE: AXMenuItem
+            TITLE: Reminders
+            ROLE: AXMenuItem
+            TITLE: Show “Reminders” in Finder
+            ROLE: AXMenuItem
+            TITLE: Script Editor
+            ROLE: AXMenuItem
+            TITLE: Show “Script Editor” in Finder
+            ROLE: AXMenuItem
+            TITLE: System Settings
+            ROLE: AXMenuItem
+            TITLE: Show “System Settings” in Finder
+            ROLE: AXMenuItem
+            TITLE: Tips
+            ROLE: AXMenuItem
+            TITLE: Show “Tips” in Finder
+            ROLE: AXMenuItem
+            TITLE: WeChat
+            ROLE: AXMenuItem
+            TITLE: Show “WeChat” in Finder
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Documents
+            ROLE: AXMenuItem
+            TITLE: Create_Fall_2026_Reminders.applescript
+            ROLE: AXMenuItem
+            TITLE: Show “Create_Fall_2026_Reminders.applescript” in Finder
+            ROLE: AXMenuItem
+            TITLE: CS245_F26_A01.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “CS245_F26_A01.pdf” in Finder
+            ROLE: AXMenuItem
+            TITLE: Fall_2026_Courses_v2.ics
+            ROLE: AXMenuItem
+            TITLE: Show “Fall_2026_Courses_v2.ics” in Finder
+            ROLE: AXMenuItem
+            TITLE: jev-jarvis-macos-v0.5.0.zip
+            ROLE: AXMenuItem
+            TITLE: Show “jev-jarvis-macos-v0.5.0.zip” in Finder
+            ROLE: AXMenuItem
+            TITLE: Lecture_Notes_F26.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “Lecture_Notes_F26.pdf” in Finder
+            ROLE: AXMenuItem
+            TITLE: note
+            ROLE: AXMenuItem
+            TITLE: Show “note” in Finder
+            ROLE: AXMenuItem
+            TITLE: Winter 2026_ Object-Oriented Software Development.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “Winter 2026_ Object-Oriented Software Development.pdf” in Finder
+            ROLE: AXMenuItem
+            TITLE: ZCK Resume.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “ZCK Resume.pdf” in Finder
+            ROLE: AXMenuItem
+            TITLE: ZCK_RESUME.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “ZCK_RESUME.pdf” in Finder
+            ROLE: AXMenuItem
+            TITLE: ZCK_RESUME.pdf
+            ROLE: AXMenuItem
+            TITLE: Show “ZCK_RESUME.pdf” in Finder
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Servers
+            ROLE: AXMenuItem
+            TITLE: Macintosh HD
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Clear Menu
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Force Quit…
+        ROLE: AXMenuItem
+        TITLE: Force Quit WeChat
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Sleep
+        ROLE: AXMenuItem
+        TITLE: Restart…
+        ROLE: AXMenuItem
+        TITLE: Restart
+        ROLE: AXMenuItem
+        TITLE: Shut Down…
+        ROLE: AXMenuItem
+        TITLE: Shut Down
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Lock Screen
+        ROLE: AXMenuItem
+        TITLE: Log Out 少废话你GPA多少…
+        ROLE: AXMenuItem
+        TITLE: Log Out 少废话你GPA多少
+        ROLE: AXMenuItem
+    ROLE: AXMenuBarItem
+    TITLE: WeChat
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: About WeChat
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Proxy Settings...
+        ROLE: AXMenuItem
+        TITLE: Settings…
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Lock
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Services
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Activity Monitor
+            ROLE: AXMenuItem
+            TITLE: Allocations & Leaks
+            ROLE: AXMenuItem
+            TITLE: File Activity
+            ROLE: AXMenuItem
+            TITLE: System Trace
+            ROLE: AXMenuItem
+            TITLE: Time Profile Active Application
+            ROLE: AXMenuItem
+            TITLE: Time Profile App Under Mouse
+            ROLE: AXMenuItem
+            TITLE: Time Profile Entire System
+            ROLE: AXMenuItem
+            TITLE: Toggle Instruments Recording
+            ROLE: AXMenuItem
+            TITLE: Services Settings…
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Hide WeChat
+        ROLE: AXMenuItem
+        TITLE: Hide Others
+        ROLE: AXMenuItem
+        TITLE: Show All
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Feedback
+        ROLE: AXMenuItem
+        TITLE: Third-party support
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Quit WeChat
+        ROLE: AXMenuItem
+        TITLE: Quit and Keep Windows
+    ROLE: AXMenuBarItem
+    TITLE: File
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: New Chat…
+        ROLE: AXMenuItem
+        TITLE: Sticky/Unsticky
+        ROLE: AXMenuItem
+        TITLE: Mute/Unmute
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Migrate & Backup...
+        ROLE: AXMenuItem
+        TITLE: Close
+        ROLE: AXMenuItem
+        TITLE: Close All
+    ROLE: AXMenuBarItem
+    TITLE: Edit
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: Undo
+        ROLE: AXMenuItem
+        TITLE: Redo
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Cut
+        ROLE: AXMenuItem
+        TITLE: Copy
+        ROLE: AXMenuItem
+        TITLE: Paste
+        ROLE: AXMenuItem
+        TITLE: Paste and Match Style
+        ROLE: AXMenuItem
+        TITLE: Delete
+        ROLE: AXMenuItem
+        TITLE: Select All
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Find…
+        ROLE: AXMenuItem
+        TITLE: Spelling and Grammar
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Show Spelling and Grammar
+            ROLE: AXMenuItem
+            TITLE: Check Document Now
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Check Spelling While Typing
+            ROLE: AXMenuItem
+            TITLE: Check Grammar With Spelling
+            ROLE: AXMenuItem
+            TITLE: Correct Spelling Automatically
+        ROLE: AXMenuItem
+        TITLE: Substitutions
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Show Substitutions
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Smart Copy/Paste
+            ROLE: AXMenuItem
+            TITLE: Smart Quotes
+            ROLE: AXMenuItem
+            TITLE: Smart Dashes
+            ROLE: AXMenuItem
+            TITLE: Smart Links
+            ROLE: AXMenuItem
+            TITLE: Data Detectors
+            ROLE: AXMenuItem
+            TITLE: Text Replacement
+        ROLE: AXMenuItem
+        TITLE: Transformations
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Make Upper Case
+            ROLE: AXMenuItem
+            TITLE: Make Lower Case
+            ROLE: AXMenuItem
+            TITLE: Capitalize
+        ROLE: AXMenuItem
+        TITLE: Speech
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Start Speaking
+            ROLE: AXMenuItem
+            TITLE: Stop Speaking
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: AutoFill
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Contact…
+            ROLE: AXMenuItem
+            TITLE: Passwords…
+            ROLE: AXMenuItem
+            TITLE: Credit Card…
+        ROLE: AXMenuItem
+        TITLE: Start Dictation…
+        ROLE: AXMenuItem
+        TITLE: Emoji & Symbols
+    ROLE: AXMenuBarItem
+    TITLE: View
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: Make Bigger
+        ROLE: AXMenuItem
+        TITLE: Make Normal Size
+        ROLE: AXMenuItem
+        TITLE: Make Smaller
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Show Next Chat
+        ROLE: AXMenuItem
+        TITLE: Show Previous Chat
+        ROLE: AXMenuItem
+        TITLE: Jump to Next Unread Chat
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Enter Full Screen
+    ROLE: AXMenuBarItem
+    TITLE: Window
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+        TITLE: Minimize
+        ROLE: AXMenuItem
+        TITLE: Minimize All
+        ROLE: AXMenuItem
+        TITLE: Zoom
+        ROLE: AXMenuItem
+        TITLE: Zoom All
+        ROLE: AXMenuItem
+        TITLE: Fill
+        ROLE: AXMenuItem
+        TITLE: Center
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Move & Resize
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Halves
+            ROLE: AXMenuItem
+            TITLE: Left
+            ROLE: AXMenuItem
+            TITLE: Right
+            ROLE: AXMenuItem
+            TITLE: Top
+            ROLE: AXMenuItem
+            TITLE: Bottom
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Quarters
+            ROLE: AXMenuItem
+            TITLE: Top Left
+            ROLE: AXMenuItem
+            TITLE: Top Right
+            ROLE: AXMenuItem
+            TITLE: Bottom Left
+            ROLE: AXMenuItem
+            TITLE: Bottom Right
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Arrange
+            ROLE: AXMenuItem
+            TITLE: Left & Right
+            ROLE: AXMenuItem
+            TITLE: Left & Quarters
+            ROLE: AXMenuItem
+            TITLE: Right & Left
+            ROLE: AXMenuItem
+            TITLE: Right & Quarters
+            ROLE: AXMenuItem
+            TITLE: Top & Bottom
+            ROLE: AXMenuItem
+            TITLE: Top & Quarters
+            ROLE: AXMenuItem
+            TITLE: Bottom & Top
+            ROLE: AXMenuItem
+            TITLE: Bottom & Quarters
+            ROLE: AXMenuItem
+            TITLE: Quarters
+            ROLE: AXMenuItem
+            ROLE: AXMenuItem
+            TITLE: Return to Previous Size
+        ROLE: AXMenuItem
+        TITLE: Full Screen Tile
+          ROLE: AXMenu
+            ROLE: AXMenuItem
+            TITLE: Left of Screen
+            ROLE: AXMenuItem
+            TITLE: Right of Screen
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Remove Window from Set
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Chats
+        ROLE: AXMenuItem
+        TITLE: Contacts
+        ROLE: AXMenuItem
+        TITLE: Favorites
+        ROLE: AXMenuItem
+        TITLE: Chat Files
+        ROLE: AXMenuItem
+        TITLE: Moments
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: Bring All to Front
+        ROLE: AXMenuItem
+        TITLE: Arrange in Front
+        ROLE: AXMenuItem
+        ROLE: AXMenuItem
+        TITLE: WeChat (Chats)
+    ROLE: AXMenuBarItem
+    TITLE: Help
+      ROLE: AXMenu
+        ROLE: AXMenuItem
+          ROLE: AXTextField
+          ROLE: AXTable
+          DESC: search result
+            ROLE: AXColumn
+        ROLE: AXMenuItem
+        TITLE: WeChat Help
+  ROLE: AXMenuBar
+    ROLE: AXMenuBarItem
+
+扫描完成，共检查 233 个 UI 节点
