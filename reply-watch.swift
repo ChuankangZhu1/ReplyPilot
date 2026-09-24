@@ -313,6 +313,65 @@ func fingerprint(_ conversation: Conversation) -> String {
     return conversation.chatName + "\u{1D}" + body
 }
 
+// MARK: - AI / Decision Provider
+
+enum ReplyDecisionAction {
+    case ignore
+    case generate
+    case review
+}
+
+struct ReplyDecision {
+    let action: ReplyDecisionAction
+    let reason: String?
+}
+
+protocol DecisionProvider {
+    func decide(
+        chatName: String,
+        messages: [ChatMessage]
+    ) -> ReplyDecision
+}
+
+struct RuleBasedDecisionProvider: DecisionProvider {
+    func decide(
+        chatName: String,
+        messages: [ChatMessage]
+    ) -> ReplyDecision {
+
+        guard let latest = messages.last else {
+            return ReplyDecision(
+                action: .ignore,
+                reason: "没有可处理的消息"
+            )
+        }
+
+        // Never answer ourselves.
+        if latest.sender == "我" {
+            return ReplyDecision(
+                action: .ignore,
+                reason: nil
+            )
+        }
+
+        // Media support stays conservative for now.
+        if latest.text.hasPrefix("[") {
+            return ReplyDecision(
+                action: .review,
+                reason: "暂不自动处理媒体消息"
+            )
+        }
+
+        return ReplyDecision(
+            action: .generate,
+            reason: nil
+        )
+    }
+}
+
+let decisionProvider: DecisionProvider = RuleBasedDecisionProvider()
+
+
 // MARK: - AI / Language Provider
 
 struct ReplyGenerationResult {
@@ -330,9 +389,9 @@ protocol LanguageProvider {
 
 struct OpenAILanguageProvider: LanguageProvider {
     func generateReplies(
-            chatName: String,
-            messages: [ChatMessage]
-        ) -> ReplyGenerationResult? {
+        chatName: String,
+        messages: [ChatMessage]
+    ) -> ReplyGenerationResult? {
 
         guard let apiKey =
             ProcessInfo.processInfo.environment["OPENAI_API_KEY"],
@@ -764,9 +823,22 @@ guard ProcessInfo.processInfo.environment[
 }
 
 print("")
-print("╭──────────────────────────────╮")
-print("│    ReplyPilot Watcher v0.4.0-dev   │")
-print("╰──────────────────────────────╯")
+
+let appTitle = "ReplyPilot Watcher v0.4.0-dev"
+let bannerWidth = max(38, appTitle.count + 8)
+let bannerPadding = bannerWidth - appTitle.count
+let leftPadding = bannerPadding / 2
+let rightPadding = bannerPadding - leftPadding
+
+print("╭" + String(repeating: "─", count: bannerWidth) + "╮")
+print(
+    "│"
+    + String(repeating: " ", count: leftPadding)
+    + appTitle
+    + String(repeating: " ", count: rightPadding)
+    + "│"
+)
+print("╰" + String(repeating: "─", count: bannerWidth) + "╯")
 print("")
 
 if autoSend {
@@ -783,6 +855,8 @@ if autoSend {
 } else {
     print("不会自动发送。")
 }
+print("决策引擎：RuleBased")
+print("语言引擎：OpenAI")
 print("Ctrl+C 随时停止。")
 print("")
 
@@ -855,19 +929,37 @@ while true {
 
         let latest = conversation.messages.last!
 
-        // Never answer ourselves.
-        if latest.sender == "我" {
-            lastHandledFingerprint = fp
-            return
-        }
+        let decision = decisionProvider.decide(
+            chatName: conversation.chatName,
+            messages: conversation.messages
+        )
 
-        // v0.2 doesn't understand images/voice/etc.
-        if latest.text.hasPrefix("[") {
-            print("")
-            print("📎 \(conversation.chatName)：\(latest.text)")
-            print("暂不自动处理媒体消息")
+        switch decision.action {
+
+        case .ignore:
             lastHandledFingerprint = fp
             return
+
+        case .review:
+            print("")
+
+            if latest.text.hasPrefix("[") {
+                print("📎 \(conversation.chatName)：\(latest.text)")
+            } else {
+                print("🟡 需要人工确认 · \(conversation.chatName)")
+                print("\(latest.text)")
+            }
+
+            if let reason = decision.reason,
+               !reason.isEmpty {
+                print(reason)
+            }
+
+            lastHandledFingerprint = fp
+            return
+
+        case .generate:
+            break
         }
 
         print("")
