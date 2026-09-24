@@ -3,7 +3,7 @@ import ApplicationServices
 import Foundation
 
 // ============================================================
-// ReplyPilot Watcher v0.3.2
+// ReplyPilot Watcher v0.4.0-dev
 //
 // Default:
 //   New incoming message -> GPT -> print 3 candidates
@@ -313,258 +313,297 @@ func fingerprint(_ conversation: Conversation) -> String {
     return conversation.chatName + "\u{1D}" + body
 }
 
-// MARK: - GPT
+// MARK: - AI / Language Provider
 
-func generateReplies(
-    chatName: String,
-    messages: [ChatMessage]
-) -> ([String], Int?, Int?)? {
+struct ReplyGenerationResult {
+    let replies: [String]
+    let inputTokens: Int?
+    let outputTokens: Int?
+}
 
-    guard let apiKey =
-        ProcessInfo.processInfo.environment["OPENAI_API_KEY"],
-        !apiKey.isEmpty
-    else {
-        print("❌ OPENAI_API_KEY 不存在")
-        return nil
-    }
+protocol LanguageProvider {
+    func generateReplies(
+        chatName: String,
+        messages: [ChatMessage]
+    ) -> ReplyGenerationResult?
+}
 
-    let model =
-        ProcessInfo.processInfo.environment["OPENAI_MODEL"]
-        ?? "gpt-5.6-luna"
+struct OpenAILanguageProvider: LanguageProvider {
+    func generateReplies(
+            chatName: String,
+            messages: [ChatMessage]
+        ) -> ReplyGenerationResult? {
 
-    let modelMessages = Array(messages.suffix(6))
-
-    let conversationText = modelMessages.map {
-        "\($0.sender)：\($0.text)"
-    }.joined(separator: "\n")
-
-    let prompt = """
-你是私人微信回复助手。根据最近聊天判断现在是否需要回复。
-
-规则：
-- 重点承接最新一句，同时参考上下文。
-- 像真人微信：简短、自然、不作文、不客服。
-- 不编造用户现实状态、经历、位置或承诺。
-- 不要说“刚看到”“刚忙完”等未提供的事实。
-- 不强行提问或开启新话题。
-- 嗯、哈哈、ok、good、好的等短消息，如果不回复也自然，可以 SKIP。
-- BEST 是此刻最适合直接发送的回复；ALT1/ALT2 是合理备选。
-
-只能输出以下两种格式之一：
-
-SKIP
-
-或：
-
-BEST|||最佳回复
-ALT1|||备选1
-ALT2|||备选2
-
-当前聊天：\(chatName)
-
-最近消息：
-\(conversationText)
-"""
-
-    guard let url = URL(
-        string: "https://api.openai.com/v1/responses"
-    ) else {
-        return nil
-    }
-
-    var request = URLRequest(url: url)
-
-    request.httpMethod = "POST"
-    request.timeoutInterval = 45
-
-    request.setValue(
-        "application/json",
-        forHTTPHeaderField: "Content-Type"
-    )
-
-    request.setValue(
-        "Bearer \(apiKey)",
-        forHTTPHeaderField: "Authorization"
-    )
-
-    let body: [String: Any] = [
-        "model": model,
-        "input": prompt,
-        "reasoning": [
-            "effort": "none"
-        ],
-        "text": [
-            "verbosity": "low"
-        ],
-        "max_output_tokens": 120
-    ]
-
-    guard let requestBody = try? JSONSerialization.data(
-        withJSONObject: body
-    ) else {
-        return nil
-    }
-
-    request.httpBody = requestBody
-
-    let semaphore = DispatchSemaphore(value: 0)
-
-    var responseData: Data?
-    var responseError: Error?
-    var statusCode: Int?
-
-    URLSession.shared.dataTask(with: request) {
-        data,
-        response,
-        error in
-
-        responseData = data
-        responseError = error
-
-        if let http = response as? HTTPURLResponse {
-            statusCode = http.statusCode
+        guard let apiKey =
+            ProcessInfo.processInfo.environment["OPENAI_API_KEY"],
+            !apiKey.isEmpty
+        else {
+            print("❌ OPENAI_API_KEY 不存在")
+            return nil
         }
 
-        semaphore.signal()
-    }.resume()
+        let model =
+            ProcessInfo.processInfo.environment["OPENAI_MODEL"]
+            ?? "gpt-5.6-luna"
 
-    _ = semaphore.wait(
-        timeout: .now() + 50
-    )
+        let modelMessages = Array(messages.suffix(6))
 
-    if let error = responseError {
-        print("❌ GPT 请求失败：\(error.localizedDescription)")
-        return nil
-    }
+        let conversationText = modelMessages.map {
+            "\($0.sender)：\($0.text)"
+        }.joined(separator: "\n")
 
-    guard let data = responseData else {
-        print("❌ GPT 没有返回数据")
-        return nil
-    }
+        let prompt = """
+    你是私人微信回复助手。根据最近聊天判断现在是否需要回复。
 
-    guard statusCode == 200 else {
-        print("❌ OpenAI HTTP \(statusCode ?? -1)")
+    规则：
+    - 重点承接最新一句，同时参考上下文。
+    - 像真人微信：简短、自然、不作文、不客服。
+    - 不编造用户现实状态、经历、位置或承诺。
+    - 不要说“刚看到”“刚忙完”等未提供的事实。
+    - 不强行提问或开启新话题。
+    - 嗯、哈哈、ok、good、好的等短消息，如果不回复也自然，可以 SKIP。
+    - BEST 是此刻最适合直接发送的回复；ALT1/ALT2 是合理备选。
 
-        if let text = String(
-            data: data,
-            encoding: .utf8
+    只能输出以下两种格式之一：
+
+    SKIP
+
+    或：
+
+    BEST|||最佳回复
+    ALT1|||备选1
+    ALT2|||备选2
+
+    当前聊天：\(chatName)
+
+    最近消息：
+    \(conversationText)
+    """
+
+        guard let url = URL(
+            string: "https://api.openai.com/v1/responses"
+        ) else {
+            return nil
+        }
+
+        var request = URLRequest(url: url)
+
+        request.httpMethod = "POST"
+        request.timeoutInterval = 45
+
+        request.setValue(
+            "application/json",
+            forHTTPHeaderField: "Content-Type"
+        )
+
+        request.setValue(
+            "Bearer \(apiKey)",
+            forHTTPHeaderField: "Authorization"
+        )
+
+        let body: [String: Any] = [
+            "model": model,
+            "input": prompt,
+            "reasoning": [
+                "effort": "none"
+            ],
+            "text": [
+                "verbosity": "low"
+            ],
+            "max_output_tokens": 120
+        ]
+
+        guard let requestBody = try? JSONSerialization.data(
+            withJSONObject: body
+        ) else {
+            return nil
+        }
+
+        request.httpBody = requestBody
+
+        let semaphore = DispatchSemaphore(value: 0)
+
+        var responseData: Data?
+        var responseError: Error?
+        var statusCode: Int?
+
+        URLSession.shared.dataTask(with: request) {
+            data,
+            response,
+            error in
+
+            responseData = data
+            responseError = error
+
+            if let http = response as? HTTPURLResponse {
+                statusCode = http.statusCode
+            }
+
+            semaphore.signal()
+        }.resume()
+
+        _ = semaphore.wait(
+            timeout: .now() + 50
+        )
+
+        if let error = responseError {
+            print("❌ GPT 请求失败：\(error.localizedDescription)")
+            return nil
+        }
+
+        guard let data = responseData else {
+            print("❌ GPT 没有返回数据")
+            return nil
+        }
+
+        guard statusCode == 200 else {
+            print("❌ OpenAI HTTP \(statusCode ?? -1)")
+
+            if let text = String(
+                data: data,
+                encoding: .utf8
+            ) {
+                print(text)
+            }
+
+            return nil
+        }
+
+        guard let json =
+            try? JSONSerialization.jsonObject(
+                with: data
+            ) as? [String: Any]
+        else {
+            print("❌ GPT 返回无法解析")
+            return nil
+        }
+
+        var outputText = ""
+
+        if let output =
+            json["output"] as? [[String: Any]] {
+
+            for item in output {
+                guard let content =
+                    item["content"] as? [[String: Any]]
+                else {
+                    continue
+                }
+
+                for part in content {
+                    if part["type"] as? String == "output_text",
+                       let text = part["text"] as? String {
+                        outputText += text
+                    }
+                }
+            }
+        }
+
+        guard !outputText.isEmpty else {
+            print("❌ GPT 返回空文本")
+            return nil
+        }
+
+        let normalizedOutput = outputText
+            .trimmingCharacters(in: .whitespacesAndNewlines)
+
+        if normalizedOutput.uppercased() == "SKIP" {
+            var inputTokens: Int?
+            var outputTokens: Int?
+
+            if let usage = json["usage"] as? [String: Any] {
+                inputTokens = usage["input_tokens"] as? Int
+                outputTokens = usage["output_tokens"] as? Int
+            }
+
+            return ReplyGenerationResult(
+                replies: ["__REPLYPILOT_SKIP__"],
+                inputTokens: inputTokens,
+                outputTokens: outputTokens
+            )
+        }
+
+        var replies: [String] = []
+
+        for raw in outputText.components(
+            separatedBy: .newlines
         ) {
-            print(text)
-        }
+            let line = raw.trimmingCharacters(
+                in: .whitespacesAndNewlines
+            )
 
-        return nil
-    }
-
-    guard let json =
-        try? JSONSerialization.jsonObject(
-            with: data
-        ) as? [String: Any]
-    else {
-        print("❌ GPT 返回无法解析")
-        return nil
-    }
-
-    var outputText = ""
-
-    if let output =
-        json["output"] as? [[String: Any]] {
-
-        for item in output {
-            guard let content =
-                item["content"] as? [[String: Any]]
+            guard line.hasPrefix("BEST|||")
+                || line.hasPrefix("ALT1|||")
+                || line.hasPrefix("ALT2|||")
             else {
                 continue
             }
 
-            for part in content {
-                if part["type"] as? String == "output_text",
-                   let text = part["text"] as? String {
-                    outputText += text
-                }
+            guard let range = line.range(of: "|||") else {
+                continue
+            }
+
+            let reply = String(
+                line[range.upperBound...]
+            ).trimmingCharacters(
+                in: .whitespacesAndNewlines
+            )
+
+            if !reply.isEmpty {
+                replies.append(reply)
             }
         }
-    }
 
-    guard !outputText.isEmpty else {
-        print("❌ GPT 返回空文本")
-        return nil
-    }
+        guard replies.count == 3 else {
+            print("❌ 没解析到 3 条候选")
+            print(outputText)
+            return nil
+        }
 
-    let normalizedOutput = outputText
-        .trimmingCharacters(in: .whitespacesAndNewlines)
-
-    if normalizedOutput.uppercased() == "SKIP" {
         var inputTokens: Int?
         var outputTokens: Int?
 
-        if let usage = json["usage"] as? [String: Any] {
-            inputTokens = usage["input_tokens"] as? Int
-            outputTokens = usage["output_tokens"] as? Int
+        if let usage =
+            json["usage"] as? [String: Any] {
+
+            inputTokens =
+                usage["input_tokens"] as? Int
+
+            outputTokens =
+                usage["output_tokens"] as? Int
         }
 
-        return (
-            ["__REPLYPILOT_SKIP__"],
-            inputTokens,
-            outputTokens
+        return ReplyGenerationResult(
+            replies: replies,
+            inputTokens: inputTokens,
+            outputTokens: outputTokens
         )
     }
 
-    var replies: [String] = []
+}
 
-    for raw in outputText.components(
-        separatedBy: .newlines
-    ) {
-        let line = raw.trimmingCharacters(
-            in: .whitespacesAndNewlines
-        )
+let languageProvider = OpenAILanguageProvider()
 
-        guard line.hasPrefix("BEST|||")
-            || line.hasPrefix("ALT1|||")
-            || line.hasPrefix("ALT2|||")
-        else {
-            continue
-        }
-
-        guard let range = line.range(of: "|||") else {
-            continue
-        }
-
-        let reply = String(
-            line[range.upperBound...]
-        ).trimmingCharacters(
-            in: .whitespacesAndNewlines
-        )
-
-        if !reply.isEmpty {
-            replies.append(reply)
-        }
-    }
-
-    guard replies.count == 3 else {
-        print("❌ 没解析到 3 条候选")
-        print(outputText)
+// Compatibility wrapper:
+// Keep the watcher code unchanged while v0.4 moves AI behind a provider.
+func generateReplies(
+    chatName: String,
+    messages: [ChatMessage]
+) -> ([String], Int?, Int?)? {
+    guard let result = languageProvider.generateReplies(
+        chatName: chatName,
+        messages: messages
+    ) else {
         return nil
     }
 
-    var inputTokens: Int?
-    var outputTokens: Int?
-
-    if let usage =
-        json["usage"] as? [String: Any] {
-
-        inputTokens =
-            usage["input_tokens"] as? Int
-
-        outputTokens =
-            usage["output_tokens"] as? Int
-    }
-
     return (
-        replies,
-        inputTokens,
-        outputTokens
+        result.replies,
+        result.inputTokens,
+        result.outputTokens
     )
 }
+
 
 // MARK: - Fill candidate
 
@@ -726,7 +765,7 @@ guard ProcessInfo.processInfo.environment[
 
 print("")
 print("╭──────────────────────────────╮")
-print("│    ReplyPilot Watcher v0.3.2   │")
+print("│    ReplyPilot Watcher v0.4.0-dev   │")
 print("╰──────────────────────────────╯")
 print("")
 
