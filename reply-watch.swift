@@ -44,6 +44,73 @@ func loadAutoWhitelist() -> Set<String> {
 
 let autoWhitelist = loadAutoWhitelist()
 
+// MARK: - WeChat native emoji
+
+let weChatEmojiCodes: Set<String> = [
+    "[微笑]", "[撇嘴]", "[色]", "[发呆]", "[得意]", "[流泪]", "[害羞]", "[闭嘴]",
+    "[睡]", "[大哭]", "[尴尬]", "[发怒]", "[调皮]", "[呲牙]", "[惊讶]", "[难过]",
+    "[囧]", "[抓狂]", "[吐]", "[偷笑]", "[愉快]", "[白眼]", "[傲慢]", "[困]",
+    "[惊恐]", "[憨笑]", "[悠闲]", "[咒骂]", "[疑问]", "[嘘]", "[晕]", "[衰]",
+    "[骷髅]", "[敲打]", "[再见]", "[擦汗]", "[抠鼻]", "[鼓掌]", "[坏笑]", "[右哼哼]",
+    "[鄙视]", "[委屈]", "[快哭了]", "[阴险]", "[亲亲]", "[可怜]", "[笑脸]", "[生病]",
+    "[脸红]", "[破涕为笑]", "[恐惧]", "[失望]", "[无语]", "[嘿哈]", "[捂脸]", "[奸笑]",
+    "[机智]", "[皱眉]", "[耶]", "[吃瓜]", "[加油]", "[汗]", "[天啊]", "[Emm]",
+    "[社会社会]", "[旺柴]", "[好的]", "[打脸]", "[哇]", "[翻白眼]", "[666]", "[让我看看]",
+    "[叹气]", "[苦涩]", "[裂开]", "[嘴唇]", "[爱心]", "[心碎]", "[拥抱]", "[强]",
+    "[弱]", "[握手]", "[胜利]", "[抱拳]", "[勾引]", "[拳头]", "[OK]", "[合十]",
+    "[啤酒]", "[咖啡]", "[蛋糕]", "[玫瑰]", "[凋谢]", "[菜刀]", "[炸弹]", "[便便]",
+    "[月亮]", "[太阳]", "[庆祝]", "[礼物]", "[红包]", "[福]", "[烟花]", "[猪头]",
+    "[跳跳]", "[发抖]", "[转圈]"
+]
+
+// Keep the model prompt compact to limit token overhead.
+// The full set above is used locally for output validation.
+let recommendedWeChatEmojiCodes: [String] = [
+    "[微笑]", "[发呆]", "[流泪]", "[害羞]", "[呲牙]", "[偷笑]", "[愉快]", "[白眼]",
+    "[疑问]", "[捂脸]", "[奸笑]", "[机智]", "[吃瓜]", "[旺柴]", "[好的]", "[打脸]",
+    "[哇]", "[翻白眼]", "[666]", "[让我看看]", "[叹气]", "[苦涩]", "[裂开]"
+]
+
+let unsupportedMediaPlaceholders: Set<String> = [
+    "[图片]",
+    "[视频]",
+    "[语音]",
+    "[文件]",
+    "[转发的聊天记录]",
+    "[媒体消息]"
+]
+
+func bracketTokens(in text: String) -> [String] {
+    guard let regex = try? NSRegularExpression(
+        pattern: #"\[[^\]\n]{1,20}\]"#
+    ) else {
+        return []
+    }
+
+    let nsText = text as NSString
+    let range = NSRange(
+        location: 0,
+        length: nsText.length
+    )
+
+    return regex.matches(
+        in: text,
+        range: range
+    ).map {
+        nsText.substring(with: $0.range)
+    }
+}
+
+func validateGeneratedReply(_ text: String) -> Bool {
+    for token in bracketTokens(in: text) {
+        guard weChatEmojiCodes.contains(token) else {
+            return false
+        }
+    }
+
+    return true
+}
+
 if autoSend && autoWhitelist.isEmpty {
     print("❌ AUTO 白名单为空：~/.replypilot/whitelist.txt")
     exit(2)
@@ -319,11 +386,36 @@ enum ReplyDecisionAction {
     case ignore
     case generate
     case review
+
+    var displayName: String {
+        switch self {
+        case .ignore:
+            return "IGNORE"
+        case .generate:
+            return "REPLY"
+        case .review:
+            return "REVIEW"
+        }
+    }
 }
 
 struct ReplyDecision {
     let action: ReplyDecisionAction
     let reason: String?
+    let engine: String
+    let confidence: Double?
+
+    init(
+        action: ReplyDecisionAction,
+        reason: String? = nil,
+        engine: String = "RuleBased",
+        confidence: Double? = nil
+    ) {
+        self.action = action
+        self.reason = reason
+        self.engine = engine
+        self.confidence = confidence
+    }
 }
 
 protocol DecisionProvider {
@@ -333,6 +425,8 @@ protocol DecisionProvider {
     ) -> ReplyDecision
 }
 
+// Deterministic rules always run first.
+// These are intentionally conservative and do not call any model.
 struct RuleBasedDecisionProvider: DecisionProvider {
     func decide(
         chatName: String,
@@ -349,27 +443,313 @@ struct RuleBasedDecisionProvider: DecisionProvider {
         // Never answer ourselves.
         if latest.sender == "我" {
             return ReplyDecision(
-                action: .ignore,
-                reason: nil
+                action: .ignore
             )
         }
 
-        // Media support stays conservative for now.
-        if latest.text.hasPrefix("[") {
+        // Only true media placeholders are held for review.
+        // Built-in WeChat emoji aliases such as [发呆] / [捂脸]
+        // continue through the normal decision pipeline.
+        if unsupportedMediaPlaceholders.contains(latest.text) {
             return ReplyDecision(
                 action: .review,
                 reason: "暂不自动处理媒体消息"
             )
         }
 
+        // A normal incoming text is eligible for model routing.
         return ReplyDecision(
-            action: .generate,
-            reason: nil
+            action: .generate
         )
     }
 }
 
-let decisionProvider: DecisionProvider = RuleBasedDecisionProvider()
+struct JevDecisionProvider: DecisionProvider {
+    let apiKey: String
+
+    func decide(
+        chatName: String,
+        messages: [ChatMessage]
+    ) -> ReplyDecision {
+
+        let model =
+            ProcessInfo.processInfo.environment["JEV_MODEL"]
+            ?? "jev-latest"
+
+        let minConfidence =
+            Double(
+                ProcessInfo.processInfo.environment[
+                    "JEV_MIN_CONFIDENCE"
+                ] ?? ""
+            )
+            ?? 0.65
+
+        let recentMessages = Array(messages.suffix(6)).map {
+            [
+                "sender": $0.sender,
+                "text": $0.text
+            ]
+        }
+
+        let state: [String: Any] = [
+            "application": "ReplyPilot",
+            "channel": "WeChat",
+            "chat_name": chatName,
+            "recent_messages": recentMessages
+        ]
+
+        let actionQuestion: [String: Any] = [
+            "type": "choice",
+            "instructions":
+                "Decide what ReplyPilot should do with the latest incoming WeChat message, using the recent conversation for context.",
+            "criteria": [
+                "ignore":
+                    "No reply is naturally needed now. Examples include conversation-closing acknowledgements, laughter, low-content reactions, or messages where silence is normal.",
+                "reply":
+                    "A short natural reply would be useful or expected now. Examples include a direct question, request, new information that merits acknowledgement, or an active back-and-forth conversation.",
+                "review":
+                    "Do not automate this reply. Human review is preferable because the message is sensitive, high-stakes, ambiguous in a consequential way, asks for money or credentials, could create a significant commitment, or otherwise should not be handled automatically."
+            ]
+        ]
+
+        let body: [String: Any] = [
+            "model": model,
+            "state": state,
+            "questions": [
+                "action": actionQuestion
+            ]
+        ]
+
+        guard let url = URL(
+            string: "https://api.typesafe.ai/v1/systemone"
+        ) else {
+            return ReplyDecision(
+                action: .generate,
+                reason: "Jev URL 无效，已回退",
+                engine: "RuleBased fallback"
+            )
+        }
+
+        guard let requestBody = try? JSONSerialization.data(
+            withJSONObject: body
+        ) else {
+            return ReplyDecision(
+                action: .generate,
+                reason: "Jev 请求无法编码，已回退",
+                engine: "RuleBased fallback"
+            )
+        }
+
+        var request = URLRequest(url: url)
+        request.httpMethod = "POST"
+        request.timeoutInterval = 8
+
+        request.setValue(
+            "application/json",
+            forHTTPHeaderField: "Content-Type"
+        )
+
+        request.setValue(
+            "Bearer \(apiKey)",
+            forHTTPHeaderField: "Authorization"
+        )
+
+        request.httpBody = requestBody
+
+        let semaphore = DispatchSemaphore(value: 0)
+
+        var responseData: Data?
+        var responseError: Error?
+        var statusCode: Int?
+
+        let task = URLSession.shared.dataTask(with: request) {
+            data,
+            response,
+            error in
+
+            responseData = data
+            responseError = error
+
+            if let http = response as? HTTPURLResponse {
+                statusCode = http.statusCode
+            }
+
+            semaphore.signal()
+        }
+
+        task.resume()
+
+        let waitResult = semaphore.wait(
+            timeout: .now() + 10
+        )
+
+        if waitResult == .timedOut {
+            task.cancel()
+
+            print("⚠️ Jev 超时，回退到原有 GPT 判断")
+
+            return ReplyDecision(
+                action: .generate,
+                reason: "Jev timeout",
+                engine: "RuleBased fallback"
+            )
+        }
+
+        if let error = responseError {
+            print(
+                "⚠️ Jev 请求失败：\(error.localizedDescription)，"
+                + "回退到原有 GPT 判断"
+            )
+
+            return ReplyDecision(
+                action: .generate,
+                reason: "Jev request failed",
+                engine: "RuleBased fallback"
+            )
+        }
+
+        guard statusCode == 200,
+              let data = responseData
+        else {
+            print(
+                "⚠️ Jev HTTP \(statusCode ?? -1)，"
+                + "回退到原有 GPT 判断"
+            )
+
+            return ReplyDecision(
+                action: .generate,
+                reason: "Jev HTTP error",
+                engine: "RuleBased fallback"
+            )
+        }
+
+        guard
+            let json = try? JSONSerialization.jsonObject(
+                with: data
+            ) as? [String: Any],
+            let answers =
+                json["answers"] as? [String: Any],
+            let actionAnswer =
+                answers["action"] as? [String: Any],
+            let choice =
+                actionAnswer["choice"] as? String,
+            let confidence =
+                actionAnswer["confidence"] as? Double
+        else {
+            print("⚠️ Jev 返回无法解析，回退到原有 GPT 判断")
+
+            return ReplyDecision(
+                action: .generate,
+                reason: "Jev parse failed",
+                engine: "RuleBased fallback"
+            )
+        }
+
+        if confidence < minConfidence {
+            return ReplyDecision(
+                action: .review,
+                reason:
+                    "Jev 置信度低于阈值 "
+                    + String(format: "%.2f", minConfidence),
+                engine: "Jev",
+                confidence: confidence
+            )
+        }
+
+        switch choice.lowercased() {
+
+        case "ignore":
+            return ReplyDecision(
+                action: .ignore,
+                reason: "Jev 判断当前无需回复",
+                engine: "Jev",
+                confidence: confidence
+            )
+
+        case "reply":
+            return ReplyDecision(
+                action: .generate,
+                reason: nil,
+                engine: "Jev",
+                confidence: confidence
+            )
+
+        case "review":
+            return ReplyDecision(
+                action: .review,
+                reason: "Jev 建议人工确认",
+                engine: "Jev",
+                confidence: confidence
+            )
+
+        default:
+            print(
+                "⚠️ Jev 返回未知 choice：\(choice)，"
+                + "回退到原有 GPT 判断"
+            )
+
+            return ReplyDecision(
+                action: .generate,
+                reason: "Unknown Jev choice",
+                engine: "RuleBased fallback"
+            )
+        }
+    }
+}
+
+// Hybrid routing:
+// 1. deterministic rules handle self/media;
+// 2. normal incoming text goes to Jev when configured;
+// 3. Jev failures fall back to the old GPT-side SKIP/REPLY logic.
+struct HybridDecisionProvider: DecisionProvider {
+    let rules: RuleBasedDecisionProvider
+    let jev: JevDecisionProvider?
+
+    func decide(
+        chatName: String,
+        messages: [ChatMessage]
+    ) -> ReplyDecision {
+
+        let ruleDecision = rules.decide(
+            chatName: chatName,
+            messages: messages
+        )
+
+        guard ruleDecision.action == .generate else {
+            return ruleDecision
+        }
+
+        guard let jev = jev else {
+            return ReplyDecision(
+                action: .generate,
+                engine: "RuleBased"
+            )
+        }
+
+        return jev.decide(
+            chatName: chatName,
+            messages: messages
+        )
+    }
+}
+
+let configuredJevProvider: JevDecisionProvider? = {
+    guard
+        let apiKey =
+            ProcessInfo.processInfo.environment["JEV_API_KEY"],
+        !apiKey.isEmpty
+    else {
+        return nil
+    }
+
+    return JevDecisionProvider(apiKey: apiKey)
+}()
+
+let decisionProvider: DecisionProvider =
+    HybridDecisionProvider(
+        rules: RuleBasedDecisionProvider(),
+        jev: configuredJevProvider
+    )
 
 
 // MARK: - AI / Language Provider
@@ -421,6 +801,9 @@ struct OpenAILanguageProvider: LanguageProvider {
     - 不要说“刚看到”“刚忙完”等未提供的事实。
     - 不强行提问或开启新话题。
     - 嗯、哈哈、ok、good、好的等短消息，如果不回复也自然，可以 SKIP。
+    - 回复可以是普通文字、Unicode emoji，或微信原生表情代码。
+    - 微信原生表情只使用下方提供的代码；不要自己创造新的 [表情名]。
+    - 表情不是必需的；没有明显合适的就正常回复文字。
     - BEST 是此刻最适合直接发送的回复；ALT1/ALT2 是合理备选。
 
     只能输出以下两种格式之一：
@@ -434,6 +817,9 @@ struct OpenAILanguageProvider: LanguageProvider {
     ALT2|||备选2
 
     当前聊天：\(chatName)
+
+    可用的常用微信原生表情：
+    \(recommendedWeChatEmojiCodes.joined(separator: " "))
 
     最近消息：
     \(conversationText)
@@ -609,6 +995,18 @@ struct OpenAILanguageProvider: LanguageProvider {
             )
 
             if !reply.isEmpty {
+                guard validateGeneratedReply(reply) else {
+                    let invalid = bracketTokens(in: reply)
+                        .filter { !weChatEmojiCodes.contains($0) }
+
+                    print(
+                        "⚠️ GPT 生成了未知方括号代码："
+                        + invalid.joined(separator: ", ")
+                    )
+                    print("为避免 AUTO 误发普通文字，本次回复取消")
+                    return nil
+                }
+
                 replies.append(reply)
             }
         }
@@ -824,7 +1222,7 @@ guard ProcessInfo.processInfo.environment[
 
 print("")
 
-let appTitle = "ReplyPilot Watcher v0.4.0-dev"
+let appTitle = "ReplyPilot Watcher v0.4.2-dev"
 let bannerWidth = max(38, appTitle.count + 8)
 let bannerPadding = bannerWidth - appTitle.count
 let leftPadding = bannerPadding / 2
@@ -855,8 +1253,26 @@ if autoSend {
 } else {
     print("不会自动发送。")
 }
-print("决策引擎：RuleBased")
+if configuredJevProvider != nil {
+    let jevModel =
+        ProcessInfo.processInfo.environment["JEV_MODEL"]
+        ?? "jev-latest"
+
+    let threshold =
+        ProcessInfo.processInfo.environment["JEV_MIN_CONFIDENCE"]
+        ?? "0.65"
+
+    print("决策引擎：Jev + RuleBased fallback")
+    print("Jev 模型：\(jevModel) · 最低置信度：\(threshold)")
+} else {
+    print("决策引擎：RuleBased（JEV_API_KEY 未设置）")
+}
+
 print("语言引擎：OpenAI")
+print(
+    "微信原生表情：已启用 · 内置 "
+    + "\(weChatEmojiCodes.count) 个代码"
+)
 print("Ctrl+C 随时停止。")
 print("")
 
@@ -934,16 +1350,34 @@ while true {
             messages: conversation.messages
         )
 
+        if decision.engine == "Jev" {
+            let confidenceText = decision.confidence.map {
+                String(format: "%.2f", $0)
+            } ?? "?"
+
+            print("")
+            print(
+                "🧭 Jev：\(decision.action.displayName)"
+                + " · confidence \(confidenceText)"
+            )
+        }
+
         switch decision.action {
 
         case .ignore:
+            if decision.engine == "Jev",
+               let reason = decision.reason,
+               !reason.isEmpty {
+                print("⏭️ \(reason)")
+            }
+
             lastHandledFingerprint = fp
             return
 
         case .review:
             print("")
 
-            if latest.text.hasPrefix("[") {
+            if unsupportedMediaPlaceholders.contains(latest.text) {
                 print("📎 \(conversation.chatName)：\(latest.text)")
             } else {
                 print("🟡 需要人工确认 · \(conversation.chatName)")
